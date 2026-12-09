@@ -14,7 +14,8 @@
 ## Writing
 - [ ] Read stevenson2024miniaturised thesis for extra fabrication detail (lens printing settings, backing recipe)
 - [ ] scripts/klm.py — free KLM model (1-D) to design stacks; validate against kim2023rapid Table 1 / Fig. 3 (31 % vs 44 % FBW)
-- [ ] literature/REVIEW.md — synthesis
+- [ ] literature/REVIEW.md — keep updated as each 'todo' row gets a guide
 - [ ] guides/<key>.md — one build guide per relevant paper
-- [ ] guides/SINGLE_ELEMENT.md and guides/ARRAY.md — synthesis guides for off-the-shelf builds
+- [ ] guides/ARRAY.md — synthesis guide (after joyce2014crossed / woerdman2023 guides)
+- [ ] Owner: build & measure guides/SINGLE_ELEMENT.md variant B at 3.5 MHz; feed results back
 - [ ] Electrical interface notes for the pulser/AFE (impedance, tuning, cabling)
