@@ -5,3 +5,4 @@
 - 2026-12-09 — open-UST (Roberts 2023): fetched arXiv PDF, cloned repo, literature note, build guide, scripts/tungsten_epoxy.py (replaces missing Matlab helper).
 - 2026-12-09 — Single-element literature search: 11 PDFs fetched + 8 not-fetched registered in data/articles/INDEX.md.
 - 2026-12-09 — sunol2018immersion: literature note + build guide (2 MHz air-backed disc).
+- 2026-12-09 — leaoneto2021superresolution: note + guide (3 MHz, 3D-printed case, core-shell lens; Table I inconsistencies flagged).
