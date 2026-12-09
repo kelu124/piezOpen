@@ -9,3 +9,4 @@
 - 2026-12-09 — kim2023rapid: note + guide incl. rescaling table to 1–5 MHz.
 - 2026-12-09 — stevenson2025fresnel: note + guide (mSLA StrongX Fresnel lens; resin acoustic table; imaging variant).
 - 2026-12-09 — Array + DIY projects search: 9 array PDFs fetched, 5 blocked registered; 15 projects indexed (no hobbyist MHz transducer build found).
+- 2026-12-09 — lee2022fpcb: note + guide (flex PCB = interconnect + ground + λ/4 matching; stock flex ≈ λ/4 at 3–5 MHz).
