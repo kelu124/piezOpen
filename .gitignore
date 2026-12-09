@@ -1,0 +1,25 @@
+# Owner's drop folder
+incoming/
+
+# Large files: keep metadata (INDEX.md) only
+*.pdf
+*.PDF
+*.zip
+*.tar.gz
+*.7z
+*.stl
+*.STL
+*.step
+*.STEP
+*.stp
+*.f3d
+*.FCStd
+*.mp4
+*.mov
+data/projects/*/
+!data/projects/INDEX.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
