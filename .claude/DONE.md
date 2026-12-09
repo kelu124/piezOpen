@@ -11,3 +11,4 @@
 - 2026-12-09 — Array + DIY projects search: 9 array PDFs fetched, 5 blocked registered; 15 projects indexed (no hobbyist MHz transducer build found).
 - 2026-12-09 — lee2022fpcb: note + guide (flex PCB = interconnect + ground + λ/4 matching; stock flex ≈ λ/4 at 3–5 MHz).
 - 2026-12-09 — literature/REVIEW.md (comparison table of 16 sources, cross-cutting findings, gaps) + guides/SINGLE_ELEMENT.md (combined off-the-shelf recipe, frequency/part table, 3.5 MHz recommendation).
+- 2026-12-09 — Snowball (OpenAlex refs+citations of 19 seeds → 1416 candidates → 46 selected): 7 PDFs fetched incl. roberts2021module; 32 INDEX rows; ACTION_LUC.md (42 papers to download by hand); GitHub search → 11 repos (xMasonV2 design tool); scripts/snowball.py, scripts/fetch_oa.py; skill literature-snowball.

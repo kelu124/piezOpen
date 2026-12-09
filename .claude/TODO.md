@@ -1,6 +1,8 @@
 # TODO
 
 ## Literature
+- [ ] Owner: work through ACTION_LUC.md (42 papers, P1 first)
+- [ ] Notes/guides for newly fetched: roberts2021module (merge into openust note), rodrigues20212d (2D array immersed, Sensors 2021), zapf2017diceandfill (KIT USCT dice-and-fill), angerer2022single, wang2026nickelfoam (backing), troge2010properties (photocured epoxy matching), fang2016anodic (AAO-epoxy matching)
 - [ ] Owner: drop Roberts PhD thesis (UCL eprint 10180081) + roberts2021module + roberts2019flexuct PDFs into incoming/ (UCL is Cloudflare-blocked)
 - [ ] Once thesis available: extend literature/roberts2023openust.md with thesis-only details (KLM attempts, prototyping of backing/matching, IEV study)
 - [ ] Owner: drop into incoming/ — hu2022affordable (IEEE TBME, PMC9443669) + hu2023protocol (STAR Protocols): $80 3D-printed focused 1.5/3/6 MHz transducer, top priority; also wilson2024local, barakat2023matching/backing, hidayat2023tungsten
@@ -13,7 +15,7 @@
 
 ## Writing
 - [ ] Read stevenson2024miniaturised thesis for extra fabrication detail (lens printing settings, backing recipe)
-- [ ] scripts/klm.py — free KLM model (1-D) to design stacks; validate against kim2023rapid Table 1 / Fig. 3 (31 % vs 44 % FBW)
+- [ ] Design tool: evaluate xMasonV2 (Apache-2.0, Python Mason model, impedance only) — add PZT-5A/850, W-epoxy, Al2O3-epoxy, StrongX material YAMLs; reproduce open-UST |Z| (1.1 kΩ @1.22 MHz). If pulse-echo response needed, write scripts/klm.py; validate vs kim2023rapid (31 % vs 44 % FBW)
 - [ ] literature/REVIEW.md — keep updated as each 'todo' row gets a guide
 - [ ] guides/<key>.md — one build guide per relevant paper
 - [ ] guides/ARRAY.md — synthesis guide (after joyce2014crossed / woerdman2023 guides)

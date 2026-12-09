@@ -18,3 +18,14 @@
 | ultrasonicholo | ultrasonic-holography | https://github.com/ultrasonic-homies/ultrasonic-holography | airborne phased array | MIT | out of band |
 | gladys | Gladys hydrophone — J. Ryckebusch | https://www.instructables.com/The-Gladys-Hydrophone | piezo-cylinder hydrophone kit | not checked | audio band |
 | ccrma | Build Your Own Hydrophone — Stanford CCRMA | https://ccrma.stanford.edu/courses/220a/static/BuildYourOwnHydrophone.pdf | piezo disc hydrophone | not checked | audio band |
+| xmasonv2 | xMasonV2 — ModularUS | https://github.com/ModularUS/xMasonV2 | Python transfer-matrix (Mason) sim of multi-layer piezo stacks: electrical impedance, S11, Smith chart; YAML stacks + material DB | Apache-2.0 | **design tool candidate**; material DB lacks PZT-5A/W-epoxy (add YAMLs) |
+| thurner-uts | Ultrasound_Transducer_Simulator — S. Thurner (TU Graz) | https://github.com/stephanthurner/Ultrasound_Transducer_Simulator | MATLAB Mason model + L-C matching network synthesis to 50 Ω, from model or VNA CSV | MIT | electrical matching to pulser/AFE |
+| transducer-design-web | transducer-design — dvsnehal | https://github.com/dvsnehal/transducer-design | in-browser KLM simulation + NSGA-II optimisation (Pyodide) | not stated | simulation only, not validated vs lab (per README) |
+| esdiva | eSDIva — E. Rivera | https://github.com/EstebanRivera08/eSDIva | acoustic field simulator (spatial impulse response) | BSD-3-Clause | beam/field prediction |
+| ultrasoundmodels | UltrasoundModels — tomriis | https://github.com/tomriis/UltrasoundModels | array field simulation | BSD-3-Clause | beam/field prediction |
+| transmission-analyzer | UltrasoundTransmissionAnalyzer — nnunofernandes | https://github.com/nnunofernandes/UltrasoundTransmissionAnalyzer | MATLAB through-transmission analysis (c, attenuation of samples) | Apache-2.0 | measure c/Z/α of home-made matching/backing samples |
+| mouse-cap | MOUSE-CAP — Samuel-MIT | https://github.com/Samuel-MIT/transducer-holder-for-focused-ultrasound-MOUSE-CAP | customisable 3D-printed transducer holder (Onshape) | MIT | mechanics only |
+| pic0rick | pic0rick — kelu124 | https://github.com/kelu124/pic0rick | rp2040 pulse-echo acquisition board | NOASSERTION | owner's project; electronics |
+| minus | minus — kelu124 | https://github.com/kelu124/minus | PIC32AK + rp2350 ultrasound platform | NOASSERTION | owner's project; electronics |
+| wulpus | wulpus-pro-max — Sergio5714 | https://github.com/Sergio5714/wulpus-pro-max | wearable low-power ultrasound platform | not stated | electronics |
+| awesome-openwater | awesome-openwater — OpenwaterHealth | https://github.com/OpenwaterHealth/awesome-openwater | curated list (Open-LIFU ecosystem) | CC0-1.0 | no transducer fabrication content found |

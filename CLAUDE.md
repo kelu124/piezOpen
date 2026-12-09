@@ -15,6 +15,9 @@ conductive epoxy, 3D printing, poling) are kept as documented alternatives.
 | `guides/` | Build guides, one per relevant paper/project (`<key>.md`), plus synthesis guides | yes |
 | `data/articles/` | Academic PDFs (`<key>.pdf`) + `INDEX.md` (bibliography, URL, license) | PDFs ignored, INDEX tracked |
 | `data/projects/` | DIY transducer projects (repos, write-ups) + `INDEX.md` | big files ignored, INDEX tracked |
+| `ACTION_LUC.md` | Checklist of papers the owner must download by hand (paywalled/bot-blocked) | yes |
+| `scripts/` | Helper scripts (W-epoxy masses, OpenAlex snowball, OA fetch) | yes |
+| `data/snowball/` | Snowball seeds, candidate lists, fetch reports (TSV) | yes |
 | `incoming/` | Drop folder for the owner — triage it, move content to `data/`, never commit it | ignored |
 | `.claude/skills/` | Skills built for this repo | yes |
 | `.claude/commits/` | One note per pushed commit (`YYYY-MM-DD_<shorthash>_<slug>.md`) | yes |
@@ -44,5 +47,6 @@ conductive epoxy, 3D printing, poling) are kept as documented alternatives.
 - `commit-and-log` — commit, push, write the commit note, move items TODO → DONE.
 - `fetch-paper` — find & download an open-access paper, register it in `data/articles/INDEX.md`.
 - `paper-to-guide` — read a paper and produce its literature note + build guide from the templates.
-- `triage-incoming` — process files dropped in `incoming/`.
+- `triage-incoming` — process files dropped in `incoming/` (ticks ACTION_LUC.md).
+- `literature-snowball` — find more papers via OpenAlex citations + GitHub; fills ACTION_LUC.md.
 - `transducer-design` — design rules & formulas (thickness mode, matching layers, backing, focusing, array pitch, electrical matching to the pulser/AFE).

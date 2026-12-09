@@ -14,6 +14,7 @@ description: Process files the owner dropped in incoming/ (git-ignored) — iden
      `data/projects/INDEX.md` (name, URL, what it builds, license).
    - Datasheet (PZT supplier, epoxy, …) → `data/datasheets/<vendor>_<part>.pdf` + INDEX line.
    - Free-text note/instruction from the owner → read it, act on it, add to TODO.
-3. Add a TODO item `paper-to-guide <key>` for each new relevant source.
+3. Tick the matching box in `ACTION_LUC.md` (and update the INDEX row status to `fetched (owner)`).
+   Add a TODO item `paper-to-guide <key>` for each new relevant source.
 4. Leave `incoming/` empty (moved, not copied) unless the owner wants otherwise.
 5. Commit with `commit-and-log` (`data: triage incoming (<n> items)`).
