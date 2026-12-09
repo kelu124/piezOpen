@@ -3,7 +3,9 @@
 ## Literature
 - [ ] Owner: drop Roberts PhD thesis (UCL eprint 10180081) + roberts2021module + roberts2019flexuct PDFs into incoming/ (UCL is Cloudflare-blocked)
 - [ ] Once thesis available: extend literature/roberts2023openust.md with thesis-only details (KLM attempts, prototyping of backing/matching, IEV study)
-- [ ] Search & fetch open-access papers on low-cost / DIY single-element transducers (1–10 MHz)
+- [ ] Owner: drop into incoming/ — hu2022affordable (IEEE TBME, PMC9443669) + hu2023protocol (STAR Protocols): $80 3D-printed focused 1.5/3/6 MHz transducer, top priority; also wilson2024local, barakat2023matching/backing, hidayat2023tungsten
+- [ ] paper-to-guide (single element, priority order): sunol2018immersion (2 MHz, APC disc, off-the-shelf epoxy), leaoneto2021superresolution (3 MHz, PZT-5A, W-epoxy backing, 3D case), kim2023rapid (best recipe, 590 kHz → rescale), stevenson2025fresnel (+ thesis; 1.5 MHz mSLA Fresnel lens), zhu2022gradient (3 MHz W-epoxy gradient ML), smets2026opensource (all-catalogue BOM, sub-MHz), jang2016double (lens focusing, 7 MHz), randad2018renal (lens design method)
+- [ ] Reference notes (no build guide): rathod2020matching (matching review), ferri2019lens (3D-print material properties for lenses)
 - [ ] Search & fetch papers on low-cost arrays (PZT plate dicing, 1-3 composites, flex PCB arrays)
 - [ ] Search & fetch papers on matching / backing layers (epoxy + alumina/tungsten), focusing (lenses, curved PZT)
 - [ ] Search DIY projects (GitHub, hackaday, theses) → data/projects/INDEX.md
