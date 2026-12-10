@@ -28,7 +28,7 @@ P3 = design classics and array references.
 | ☐ | `mitra2024pcb` | Low-cost scalable PCB-based 2D arrays (PVDF-TrFE on PCB, 9.8 MHz) | [doi:10.1109/jsen.2023.3344824](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947080/) | PMC (captcha) |
 | ☐ | `mitra2024volumetric` | Low-cost, easily fabricated planar array transducers (SPIE 2024) | [doi:10.1117/12.3001634](https://doi.org/10.1117/12.3001634) | SPIE (paywalled) |
 | ☐ | `wilson2024local` | Locally constructed multi-element imaging transducer for resource-poor settings | [doi:10.1016/j.ipemt.2024.100023](https://doi.org/10.1016/j.ipemt.2024.100023) | CC BY-NC-ND (Elsevier OA) |
-| ☐ | `poorman2016opensource` | Open-source small-animal MR-guided FUS system (hardware files) | [doi:10.1186/s40349-016-0066-7](https://jtultrasound.biomedcentral.com/track/pdf/10.1186/s40349-016-0066-7) | OA (BMC) — one click |
+| ☑ | `poorman2016opensource` | Open-source small-animal MR-guided FUS system (hardware files) | [doi:10.1186/s40349-016-0066-7](https://jtultrasound.biomedcentral.com/track/pdf/10.1186/s40349-016-0066-7) | OA (BMC) — one click |
 | ☐ | `yddal2014opensource` | Open-source high-throughput ultrasound treatment chamber | [doi:10.1515/bmt-2014-0046](https://hal.science/hal-03192888) | OA (HAL) — one click |
 | ☐ | `smets2026opensource-supp` | Supplementary methods (build instructions) of the already-fetched Smets 2026 letter | [doi:10.1016/j.brs.2026.103087](https://doi.org/10.1016/j.brs.2026.103087) | CC BY — supplement tab |
 
@@ -94,4 +94,4 @@ Selected in `data/snowball/selected_2026-12-10b.txt`. Already fetched in this ro
 | ☐ | `fei2015matching` | Matching-layer design method (APL) | [doi:10.1063/1.4931703](https://doi.org/10.1063/1.4931703) | AIP, OA per OpenAlex |
 | ☐ | `islam2014understanding` | Effect of the adhesive layer on a bonded piezo's impedance — bond-line control | [doi:10.1088/0964-1726/23/12/125037](https://doi.org/10.1088/0964-1726/23/12/125037) | IOP, OA per OpenAlex |
 | ☐ | `chen2022laser` | Laser-micromachined flexible line array — a dicing alternative | [doi:10.1109/ojuffc.2022.3188746](https://doi.org/10.1109/ojuffc.2022.3188746) | IEEE OJ-UFFC (OA) |
-| ☐ | `le2025fabrication` | Piezo array fabrication steps (dicing, interconnect) | [doi:10.1007/s00542-025-05892-3](https://doi.org/10.1007/s00542-025-05892-3) | Springer (OA) |
+| ☑ | `le2025fabrication` | Piezo array fabrication steps (dicing, interconnect) | [doi:10.1007/s00542-025-05892-3](https://doi.org/10.1007/s00542-025-05892-3) | Springer (OA) |
