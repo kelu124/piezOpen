@@ -26,6 +26,7 @@
 - [ ] Search & fetch papers on matching / backing layers (epoxy + alumina/tungsten), focusing (lenses, curved PZT)
 
 ## Writing
+- [ ] Tags review (data/articles/tags.json): judgement calls to confirm — lapping-by-hand kept at complexity 2 (sunol2018immersion, wilson2024local); wang2021evolvable at 4 only for sputtered Au; kim2023rapid at 2 (pre-cut plates). Vocabulary requests not yet added: evaporate-electrodes, pot-polyurethane, z-axis-tape/anisotropic-conductive-epoxy, rexolite/steel-ball lens, impedance-meter, pick-and-place, porous-pzt
 - [ ] Read stevenson2024miniaturised thesis for extra fabrication detail (lens printing settings, backing recipe)
 - [ ] Design tool: evaluate xMasonV2 (Apache-2.0, Python Mason model, impedance only) — add PZT-5A/850, W-epoxy, Al2O3-epoxy, StrongX material YAMLs; reproduce open-UST |Z| (1.1 kΩ @1.22 MHz). If pulse-echo response needed, write scripts/klm.py; validate vs kim2023rapid (31 % vs 44 % FBW)
 - [ ] literature/REVIEW.md — keep updated as each 'todo' row gets a guide
