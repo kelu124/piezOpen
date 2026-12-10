@@ -82,3 +82,16 @@ Targeted OpenAlex keyword searches (`data/snowball/selected_2026-12-10.txt`). Al
 | ☐ | `zapf2026commissioning` | KIT 3D USCT III thesis — the Karlsruhe transducer line (follows `zapf2017diceandfill`, `angerer2022single`) | [doi:10.5445/ir/1000195511](https://doi.org/10.5445/ir/1000195511) | KITopen OA (automatic download failed) |
 | ☐ | `itsumi2009low` | Low-attenuation silicone-rubber lens material — lens recipe for focused elements | [doi:10.1109/tuffc.2009.1111](https://doi.org/10.1109/tuffc.2009.1111) | IEEE (paywalled) |
 | ☐ | `pramanik2019effective` | Review of 1-3 piezocomposite effective properties — needed if we dice-and-fill | [doi:10.1088/1361-665x/ab350a](https://doi.org/10.1088/1361-665x/ab350a) | IOP, OA per OpenAlex |
+
+## Round 3 (2026-12-10) — modelling, bonding, protection, flexible arrays
+Selected in `data/snowball/selected_2026-12-10b.txt`. Already fetched in this round: `choi2026equivalent`,
+`shen2021improved`, `sherrit2007characterization`, `ding2021modeling`, `choi2025protection`, `wang2015flexible`,
+`mohammadi2026experimental`.
+
+| ☐ | key (name the file `<key>.pdf`) | why | where | access |
+|---|---|---|---|---|
+| ☐ | `zia2022estimation` | Sound speed and attenuation of common 3D-printing filaments — housings, lenses, printed matching layers | [doi:10.1109/ius54386.2022.9958029](https://doi.org/10.1109/ius54386.2022.9958029) | IEEE (paywalled) |
+| ☐ | `fei2015matching` | Matching-layer design method (APL) | [doi:10.1063/1.4931703](https://doi.org/10.1063/1.4931703) | AIP, OA per OpenAlex |
+| ☐ | `islam2014understanding` | Effect of the adhesive layer on a bonded piezo's impedance — bond-line control | [doi:10.1088/0964-1726/23/12/125037](https://doi.org/10.1088/0964-1726/23/12/125037) | IOP, OA per OpenAlex |
+| ☐ | `chen2022laser` | Laser-micromachined flexible line array — a dicing alternative | [doi:10.1109/ojuffc.2022.3188746](https://doi.org/10.1109/ojuffc.2022.3188746) | IEEE OJ-UFFC (OA) |
+| ☐ | `le2025fabrication` | Piezo array fabrication steps (dicing, interconnect) | [doi:10.1007/s00542-025-05892-3](https://doi.org/10.1007/s00542-025-05892-3) | Springer (OA) |

@@ -17,3 +17,13 @@ pulse-echo characterization ultrasound transducer bandwidth sensitivity measurem
 ultrasound transducer array kerf crosstalk fabrication PZT plate
 low-cost ultrasound tomography ring array transducers
 immersion transducer quarter-wave matching layer epoxy composite 5 MHz
+bond line thickness effect ultrasonic transducer adhesive layer
+KLM equivalent circuit model piezoelectric transducer implementation
+curved PZT bowl transducer focused fabrication low cost therapeutic
+lapping PZT plate thickness frequency tuning transducer fabrication
+ultrasound transducer electrodes silver paint sputtering comparison
+coaxial cable length effect ultrasonic transducer pulse echo
+high voltage pulser design ultrasound transducer excitation low cost
+flexible ultrasound array PZT islands polyimide fabrication
+acoustic properties 3D printing materials ultrasound speed attenuation
+epoxy tungsten backing centrifugation gradient fabrication

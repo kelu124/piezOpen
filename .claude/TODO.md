@@ -1,7 +1,8 @@
 # TODO
 
 ## Literature
-- [ ] Owner: work through ACTION_LUC.md (42 papers P1–P3 + 7 in round 2, P1 first)
+- [ ] Owner: work through ACTION_LUC.md (42 papers P1–P3 + 7 in round 2 + 5 in round 3, P1 first)
+- [ ] Notes for round-3 fetches: choi2026equivalent + shen2021improved + sherrit2007characterization → inputs for klm.py / xMasonV2 check (Sherrit: how to extract complex material constants from |Z|); choi2025protection → T/R protection note for the STHV748/AD8334 interface; ding2021modeling (bond delamination signatures in |Z|) → QA step in SINGLE_ELEMENT.md; wang2015flexible (flexible bulk-PZT array) → ARRAY.md; mohammadi2026experimental (graded backing, check numbers)
 - [ ] Notes for round-2 fetches: an2014broadband + rathod2019impedance + yildiz2024driving → electrical-interface note (tuning to STHV748/AD8334); wang2021evolvable (3D-printed Fresnel lens) → lens guide; zhu2022increasing (AC poling 1-3); boujenoui2025advances (array crosstalk); chen2021recent (design optimisation review); kim2026lowcost (Al electrodes + printed housing, 24.5 MHz PVDF)
 - [ ] Notes/guides for newly fetched: roberts2021module (merge into openust note), rodrigues20212d (2D array immersed, Sensors 2021), zapf2017diceandfill (KIT USCT dice-and-fill), angerer2022single, wang2026nickelfoam (backing), troge2010properties (photocured epoxy matching), fang2016anodic (AAO-epoxy matching)
 - [ ] Owner: drop Roberts PhD thesis (UCL eprint 10180081) + roberts2021module + roberts2019flexuct PDFs into incoming/ (UCL is Cloudflare-blocked)

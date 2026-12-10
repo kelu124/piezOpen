@@ -13,3 +13,4 @@
 - 2026-12-09 — literature/REVIEW.md (comparison table of 16 sources, cross-cutting findings, gaps) + guides/SINGLE_ELEMENT.md (combined off-the-shelf recipe, frequency/part table, 3.5 MHz recommendation).
 - 2026-12-09 — Snowball (OpenAlex refs+citations of 19 seeds → 1416 candidates → 46 selected): 7 PDFs fetched incl. roberts2021module; 32 INDEX rows; ACTION_LUC.md (42 papers to download by hand); GitHub search → 11 repos (xMasonV2 design tool); scripts/snowball.py, scripts/fetch_oa.py; skill literature-snowball.
 - 2026-12-10 — Literature round 2: targeted OpenAlex keyword search (scripts/oa_search.py, 19 queries), 15 papers selected, 8 PDFs fetched, 7 added to ACTION_LUC.md (data/snowball/*_2026-12-10.*, data/articles/INDEX.md, ACTION_LUC.md)
+- 2026-12-10 — Literature round 3: 10 more OpenAlex queries, 12 papers selected, 7 PDFs fetched, 5 added to ACTION_LUC.md (data/snowball/*_2026-12-10b.*, INDEX.md, ACTION_LUC.md)
