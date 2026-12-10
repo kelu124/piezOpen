@@ -1,0 +1,2564 @@
+{
+ "an2014broadband": {
+  "kind": [
+   "electronics"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "commercial-transducer"
+  ],
+  "band_mhz": [
+   0.25,
+   0.45
+  ],
+  "actions": [
+   "impedance-measurement",
+   "simulation",
+   "electrical-tuning",
+   "electronics-design"
+  ],
+  "materials": [
+   "transformer",
+   "inductor"
+  ],
+  "equipment": [
+   "vna-impedance-analyzer",
+   "water-tank",
+   "function-generator",
+   "oscilloscope",
+   "soldering-iron"
+  ],
+  "complexity": 3,
+  "diy_relevance": 1,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "GA picks ladder topology and L/C values maximising worst-case transducer power gain from impedance measured in water."
+ },
+ "angerer2020singlefibre": {
+  "kind": [
+   "array",
+   "measurement"
+  ],
+  "array_layout": [
+   "sparse-2d"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "single-fibre-composite"
+  ],
+  "band_mhz": [
+   1.84,
+   1.94
+  ],
+  "actions": [
+   "dice-and-fill",
+   "sputter-electrodes",
+   "pcb-design",
+   "conductive-epoxy-bond",
+   "cast-backing",
+   "thin-nonconductive-bond",
+   "impedance-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-composite",
+   "epotek-301",
+   "silver-epoxy",
+   "gold-electrode",
+   "polyurethane",
+   "tungsten-powder",
+   "rogers-laminate",
+   "fr4-pcb",
+   "metal-housing"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "sputter-coater",
+   "cnc-mill",
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "17-fibre PZT composite on PCB, TMM4 matching, PU-W backing; impedance phase at resonance flags bad backing."
+ },
+ "angerer2022single": {
+  "kind": [
+   "array",
+   "measurement"
+  ],
+  "array_layout": [
+   "sparse-2d"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "single-fibre-composite"
+  ],
+  "band_mhz": [
+   2.6,
+   2.6
+  ],
+  "actions": [
+   "dice-and-fill",
+   "pcb-design",
+   "cast-backing",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-composite",
+   "epotek-301",
+   "polyurethane",
+   "tungsten-powder",
+   "rogers-laminate",
+   "fr4-pcb"
+  ],
+  "equipment": [
+   "hydrophone",
+   "water-tank"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "Water characterisation of 18-fibre USCT arrays: 2.6 MHz, 134% BW; FE needs fitted constants and measured losses."
+ },
+ "boujenoui2025advances": {
+  "kind": [
+   "review",
+   "array"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "pzt-plate",
+   "1-3-composite"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "dice",
+   "dice-and-fill",
+   "flex-pcb",
+   "simulation",
+   "electronics-design"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "tungsten-powder"
+  ],
+  "equipment": [
+   "dicing-saw"
+  ],
+  "complexity": 3,
+  "diy_relevance": 1,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Crosstalk review: mechanisms, measurement, kerfs/fillers; ground traces between flex signal lines; terminate idle elements."
+ },
+ "casavant2026accessible": {
+  "kind": [
+   "array",
+   "system"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   1.3,
+   1.3
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "silver-paste-bond",
+   "dice",
+   "solder-wires",
+   "mould-making",
+   "pot-silicone",
+   "electronics-design",
+   "mechanical-positioning",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "silver-paste",
+   "loctite-epoxy",
+   "solder",
+   "fr4-pcb",
+   "sylgard-184"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "soldering-iron",
+   "function-generator",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 3,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": "$22.28 per array",
+  "summary": "Budget 1.3 MHz tomography rig: PZT slab glued to PCB, diced in place, Sylgard-potted 16-element arrays."
+ },
+ "chen2021recent": {
+  "kind": [
+   "review",
+   "modelling"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "1-3-composite"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "simulation"
+  ],
+  "materials": [],
+  "equipment": [],
+  "complexity": 1,
+  "diy_relevance": 1,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Survey of transducer optimisation: KLM/Mason/FEM wrapped in GA/PSO or NN surrogates; model accuracy is the limit."
+ },
+ "choi2025protection": {
+  "kind": [
+   "electronics",
+   "review"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "n/a"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "tr-protection",
+   "electronics-design"
+  ],
+  "materials": [
+   "diodes-protection",
+   "transformer"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "oscilloscope",
+   "function-generator"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "Catalogue of T/R expanders and diode/bridge/MOSFET limiters with IL, NF, recovery metrics for pulser-to-LNA protection."
+ },
+ "choi2026equivalent": {
+  "kind": [
+   "modelling",
+   "review"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "pzt-plate",
+   "pvdf"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "impedance-measurement",
+   "simulation"
+  ],
+  "materials": [],
+  "equipment": [
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Review of Mason, KLM, BVD circuit models with extraction formulas; fit BVD from VNA sweep for matching/SPICE."
+ },
+ "ding2021modeling": {
+  "kind": [
+   "single-element",
+   "measurement"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   1.71,
+   1.71
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "lap-matching",
+   "thin-nonconductive-bond",
+   "impedance-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pla",
+   "other-filler",
+   "salol"
+  ],
+  "equipment": [
+   "3d-printer-fdm",
+   "polishing",
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "Admittance sweep in air detects backing/matching debonds; printed PLA backing, Cu-PLA matching, re-meltable salol bond."
+ },
+ "eames2008sonicwindow": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   2.95,
+   5.32
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "conductive-epoxy-bond",
+   "dice",
+   "dice-and-fill",
+   "cast-matching",
+   "pot-silicone",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "silver-epoxy",
+   "epoxy-generic",
+   "fr4-pcb",
+   "gold-electrode",
+   "sylgard-184"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "press-clamp",
+   "oven",
+   "vna-impedance-analyzer",
+   "water-tank"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": "< US$200 manufacturing target",
+  "summary": "60x60 PZT-5H 2-D array diced on FR-4 PCB with filled vias; FR-4 backing rings and crosstalks."
+ },
+ "fang2016anodic": {
+  "kind": [
+   "single-element",
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   11.6,
+   11.6
+  ],
+  "actions": [
+   "pole",
+   "cast-matching",
+   "vacuum-degas",
+   "lap-matching",
+   "graded-layer",
+   "cast-backing",
+   "sputter-electrodes",
+   "impedance-measurement",
+   "pulse-echo-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "anodic-alumina",
+   "epotek-301",
+   "tungsten-powder",
+   "gold-electrode",
+   "silicone-oil",
+   "metal-housing",
+   "coax"
+  ],
+  "equipment": [
+   "poling-supply",
+   "vacuum-chamber",
+   "lapping-plate",
+   "sputter-coater",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 1,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "Epoxy-infiltrated anodic alumina membrane gives 9.5 MRayl 1-3 matching layer; 11.6 MHz, 68% BW element."
+ },
+ "ferri2019lens": {
+  "kind": [
+   "material",
+   "measurement"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "lens"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   1.112,
+   1.112
+  ],
+  "actions": [
+   "3d-print-sla",
+   "material-characterisation",
+   "simulation",
+   "hydrophone-measurement",
+   "mechanical-positioning"
+  ],
+  "materials": [
+   "sla-resin"
+  ],
+  "equipment": [
+   "3d-printer-sla",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "function-generator"
+  ],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Printed lens polymer choice: fast polymer, nominal thickness 10-25 voxels; c, rho, Z table for 13 polymers."
+ },
+ "han2021phased": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "electronic"
+  ],
+  "piezo": [
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   9.0,
+   9.0
+  ],
+  "actions": [
+   "dice-and-fill",
+   "lap",
+   "sputter-electrodes",
+   "flex-pcb",
+   "thin-nonconductive-bond",
+   "dice",
+   "cast-backing",
+   "vacuum-degas",
+   "solder-wires",
+   "pole",
+   "electrical-tuning",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epotek-301",
+   "tungsten-powder",
+   "gold-electrode",
+   "polyimide-flex",
+   "coax",
+   "inductor"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "sputter-coater",
+   "oven",
+   "vacuum-chamber",
+   "poling-supply",
+   "vna-impedance-analyzer",
+   "pulser-receiver"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "64-element 9 MHz 1-3 phased array; wrap-around ground puts all contacts on one rear flex, 1.2 uH tuning."
+ },
+ "hou2026rca": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "row-column"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "1-3-composite",
+   "pmn-pt"
+  ],
+  "band_mhz": [
+   4.8,
+   12.5
+  ],
+  "actions": [
+   "buy-elements",
+   "dice-and-fill",
+   "vacuum-degas",
+   "lap",
+   "sputter-electrodes",
+   "pole",
+   "flex-pcb",
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "cast-matching",
+   "centrifuge",
+   "lap-matching",
+   "impedance-measurement",
+   "pulse-echo-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pmn-pt",
+   "pzt-ceramic",
+   "epotek-301",
+   "epoxy-generic",
+   "alumina-powder",
+   "tungsten-powder",
+   "other-filler",
+   "gold-electrode",
+   "polyimide-flex"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "polishing",
+   "sputter-coater",
+   "vacuum-chamber",
+   "centrifuge",
+   "oven",
+   "press-clamp",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "128+128 RCA arrays on flex; fired-electrode 1-3-2 sub-dicing avoids sputtering; M-Bond 610 flex bond at 35-45 C."
+ },
+ "hu2022affordable": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "curved-piezo"
+  ],
+  "piezo": [
+   "pzt-bowl"
+  ],
+  "band_mhz": [
+   1.5,
+   6.0
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "devcon-epoxy"
+  ],
+  "equipment": [
+   "3d-printer-fdm",
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "direct",
+  "cost": "~$80 per element",
+  "summary": "Bought pre-focused Del Piezo PZT bowls, air-backed, epoxied into 3D-printed housing; no matching network needed (31-59 ohm)."
+ },
+ "jang2016double": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "press-focused",
+   "lens"
+  ],
+  "piezo": [
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   6.8,
+   6.9
+  ],
+  "actions": [
+   "buy-elements",
+   "dice-and-fill",
+   "lap",
+   "sputter-electrodes",
+   "solder-wires",
+   "machine-housing",
+   "mould-making",
+   "3d-print-fdm",
+   "cast-lens",
+   "simulation",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "epotek-301",
+   "rtv-silicone",
+   "gold-electrode",
+   "metal-housing"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "sputter-coater",
+   "oven",
+   "press-clamp",
+   "3d-printer-fdm",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Press-focused 1-3 composite plus cast Epo-tek 301 concave lens pulls F# 1.52 to 1.02; closed-form lens radius."
+ },
+ "joyce2014crossed": {
+  "kind": [
+   "array",
+   "electronics"
+  ],
+  "array_layout": [
+   "row-column"
+  ],
+  "focus": [
+   "lens"
+  ],
+  "piezo": [
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   3.0,
+   5.0
+  ],
+  "actions": [
+   "buy-elements",
+   "dice-and-fill",
+   "vacuum-degas",
+   "lap",
+   "pole",
+   "sputter-electrodes",
+   "flex-pcb",
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "machine-housing",
+   "mould-making",
+   "cast-lens",
+   "simulation",
+   "electronics-design",
+   "tr-protection"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "epoxy-generic",
+   "cyanoacrylate",
+   "alumina-powder",
+   "gold-electrode",
+   "polyimide-flex",
+   "rtv-silicone",
+   "metal-housing"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "polishing",
+   "evaporator",
+   "vacuum-chamber",
+   "poling-supply",
+   "press-clamp",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "Crossed-electrode 1-3 composite with polyimide flex as matching layer, graded-poling apodisation, +/-100 V pulser; documents bond/exotherm failures."
+ },
+ "kim2023rapid": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   0.59,
+   0.59
+  ],
+  "actions": [
+   "buy-elements",
+   "cut-plate",
+   "thin-nonconductive-bond",
+   "solder-wires",
+   "3d-print-fdm",
+   "centrifuge",
+   "cast-matching",
+   "press-matching",
+   "cast-backing",
+   "pot-silicone",
+   "simulation",
+   "pulse-echo-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "copper-foil",
+   "epoxy-generic",
+   "epotek-301",
+   "alumina-powder",
+   "tungsten-powder",
+   "pla",
+   "rtv-silicone",
+   "coax"
+  ],
+  "equipment": [
+   "precision-saw",
+   "soldering-iron",
+   "3d-printer-fdm",
+   "centrifuge",
+   "press-clamp",
+   "pulser-receiver",
+   "oscilloscope",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "PLA housing cavity doubles as mould for pressed alumina-epoxy matching and W-epoxy backing; transducer in <26 h."
+ },
+ "kim2026lowcost": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "press-focused"
+  ],
+  "piezo": [
+   "pvdf"
+  ],
+  "band_mhz": [
+   21.8,
+   24.5
+  ],
+  "actions": [
+   "buy-elements",
+   "cut-plate",
+   "3d-print-fdm",
+   "conductive-epoxy-bond",
+   "vacuum-degas",
+   "cast-backing",
+   "parylene-coating",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pvdf",
+   "aluminium-electrode",
+   "silver-epoxy",
+   "epotek-301",
+   "abs",
+   "parylene",
+   "coax",
+   "copper-foil"
+  ],
+  "equipment": [
+   "3d-printer-fdm",
+   "oven",
+   "press-clamp",
+   "vacuum-chamber",
+   "pulser-receiver",
+   "oscilloscope",
+   "parylene-coater"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "out-of-band",
+  "cost": "6.74 USD per device",
+  "summary": "Al-metallised PVDF press-focused in FDM ABS housing, silver-epoxy wiring, parylene seal; wrap housing in grounded copper foil."
+ },
+ "kratkiewicz2019photoacoustic": {
+  "kind": [
+   "system"
+  ],
+  "array_layout": [
+   "multi-element-holder"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "commercial-transducer"
+  ],
+  "band_mhz": [
+   5.0,
+   5.0
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "simulation"
+  ],
+  "materials": [
+   "pla",
+   "gelatin-agar"
+  ],
+  "equipment": [
+   "3d-printer-fdm"
+  ],
+  "complexity": 2,
+  "diy_relevance": 1,
+  "stack_fit": "direct",
+  "cost": "~$42.5k (transducers 15k, amplifiers 7.5k, DAQ 20k)",
+  "summary": "50 commercial 5 MHz receivers in PLA hemisphere for photoacoustic CT; per-channel delay calibration and near-field weighting."
+ },
+ "le2025fabrication": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   3.5,
+   6.1
+  ],
+  "actions": [
+   "buy-elements",
+   "cast-matching",
+   "lap-matching",
+   "flex-pcb",
+   "thin-nonconductive-bond",
+   "dice",
+   "electrical-tuning",
+   "impedance-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "epotek-301",
+   "alumina-powder",
+   "tungsten-powder",
+   "polyimide-flex",
+   "gold-electrode",
+   "inductor"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "oven",
+   "press-clamp",
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 3,
+  "diy_relevance": 3,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "80-element PZT array on flex bonded with thin non-conductive DP460 at 60 C/1.2 MPa; roughness contact replaces ACF."
+ },
+ "leaoneto2021superresolution": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "lens"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   3.0,
+   3.0
+  ],
+  "actions": [
+   "buy-elements",
+   "cast-backing",
+   "cast-matching",
+   "3d-print-fdm",
+   "simulation",
+   "pulse-echo-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "araldite",
+   "tungsten-powder",
+   "epoxy-generic",
+   "abs"
+  ],
+  "equipment": [
+   "3d-printer-fdm",
+   "pulser-receiver",
+   "oscilloscope",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "PZT-5A disc on water-filled ABS printed waveguide with core-shell ball lens; beware wave leakage through printed walls."
+ },
+ "lee2022fpcb": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   1.1,
+   1.7
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "flex-pcb",
+   "acf-bond",
+   "dice",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "polyimide-flex",
+   "acf",
+   "alumina-powder",
+   "epoxy-generic"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "acf-bonder",
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "water-tank"
+  ],
+  "complexity": 4,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Multilayer PI/Cu flex PCB folded over array acts as interconnect, ground and lambda/4 matching layer (~6 MRayl)."
+ },
+ "li2020sparse": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "sparse-2d"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "single-fibre-composite",
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   1.85,
+   1.95
+  ],
+  "actions": [
+   "buy-elements",
+   "dice-and-fill",
+   "silver-paint-electrodes",
+   "pole",
+   "sputter-electrodes",
+   "flex-pcb",
+   "conductive-epoxy-bond",
+   "solder-wires",
+   "cast-matching",
+   "machine-housing",
+   "pot-silicone",
+   "simulation",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "epoxy-generic",
+   "araldite",
+   "tungsten-powder",
+   "silver-paste",
+   "acf",
+   "polyimide-flex",
+   "metal-housing",
+   "rtv-silicone"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "evaporator",
+   "poling-supply",
+   "soldering-iron",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "79-element 2 MHz log-spiral sparse 2D array (fibre vs 1-3 composite) on flex via anisotropic conductive epoxy."
+ },
+ "mitra2024pcb": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pvdf"
+  ],
+  "band_mhz": [
+   9.8,
+   43.5
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "conductive-epoxy-bond",
+   "acf-bond",
+   "sputter-electrodes",
+   "parylene-coating",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pvdf",
+   "fr4-pcb",
+   "silver-epoxy",
+   "acf",
+   "gold-electrode",
+   "parylene"
+  ],
+  "equipment": [
+   "sputter-coater",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "Dicing-free 2D array: PCB pads + 3M Z-axis tape under undiced PVDF-TrFE film; mainly receive (photoacoustics)."
+ },
+ "mohammadi2026experimental": {
+  "kind": [
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "n/a"
+  ],
+  "band_mhz": [
+   2.25,
+   2.25
+  ],
+  "actions": [
+   "cast-backing",
+   "graded-layer",
+   "material-characterisation"
+  ],
+  "materials": [
+   "epoxy-generic",
+   "alumina-powder"
+  ],
+  "equipment": [
+   "pulser-receiver"
+  ],
+  "complexity": 2,
+  "diy_relevance": 1,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Graded 3-layer alumina/epoxy backing; qualitative absorption only, wrong units - warm mix to 70 C, keep alumina under 20 vol%."
+ },
+ "poorman2016opensource": {
+  "kind": [
+   "system"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "curved-piezo"
+  ],
+  "piezo": [
+   "commercial-transducer"
+  ],
+  "band_mhz": [
+   1.1,
+   3.68
+  ],
+  "actions": [
+   "buy-elements",
+   "machine-housing",
+   "mechanical-positioning",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pvc-acrylic",
+   "latex",
+   "gelatin-agar",
+   "coax"
+  ],
+  "equipment": [
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "mri"
+  ],
+  "complexity": 2,
+  "diy_relevance": 1,
+  "stack_fit": "needs-hv-change",
+  "cost": null,
+  "summary": "Open-source MRgFUS table around a commercial bowl; reusable bits: water cone with latex membrane, graphite-agar phantom."
+ },
+ "randad2018renal": {
+  "kind": [
+   "single-element",
+   "array"
+  ],
+  "array_layout": [
+   "multi-element-holder"
+  ],
+  "focus": [
+   "lens",
+   "fresnel-lens"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   0.335,
+   0.4
+  ],
+  "actions": [
+   "buy-elements",
+   "cut-plate",
+   "solder-wires",
+   "3d-print-sla",
+   "cast-matching",
+   "pot-silicone",
+   "electrical-tuning",
+   "impedance-measurement",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "alumina-powder",
+   "polyjet-resin",
+   "polyurethane",
+   "rtv-silicone",
+   "solder",
+   "inductor"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "3d-printer-sla",
+   "vna-impedance-analyzer",
+   "hydrophone",
+   "water-tank",
+   "function-generator"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "350 kHz sectored HIFU with printed holographic lens; matching paste thickness set by clamping lens in printed housing."
+ },
+ "rathod2019impedance": {
+  "kind": [
+   "electronics",
+   "review"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "n/a"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "impedance-measurement",
+   "electrical-tuning",
+   "tr-protection",
+   "simulation"
+  ],
+  "materials": [
+   "inductor",
+   "coax",
+   "diodes-protection"
+  ],
+  "equipment": [
+   "vna-impedance-analyzer",
+   "oscilloscope",
+   "pulser-receiver"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Electrical matching cookbook: BVD fit from VNA sweep, shunt inductor, L-section, filter-type networks, cable effects."
+ },
+ "rathod2020matching": {
+  "kind": [
+   "review",
+   "material",
+   "modelling"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "n/a"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "cast-matching",
+   "cast-backing",
+   "material-characterisation",
+   "simulation"
+  ],
+  "materials": [
+   "epotek-301",
+   "alumina-powder",
+   "tungsten-powder",
+   "glass-microballoons",
+   "silver-epoxy",
+   "parylene",
+   "copper-foil"
+  ],
+  "equipment": [],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Acoustic matching/backing review: Desilets and multi-layer formulas, KLM method, property table of epoxy-powder mixes."
+ },
+ "roberts2019flexuct": {
+  "kind": [
+   "array",
+   "material"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-bars"
+  ],
+  "band_mhz": [
+   2.0,
+   2.0
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "mould-making",
+   "cast-matching",
+   "stencil-coat",
+   "solder-wires",
+   "cast-backing",
+   "pot-silicone",
+   "material-characterisation",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "tungsten-powder",
+   "epoxy-generic",
+   "aptflex",
+   "pva",
+   "pla",
+   "pvc-acrylic",
+   "ribbon-cable",
+   "solder"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "3d-printer-fdm",
+   "cnc-mill",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 3,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "4-element PZT-bar segment; W-epoxy matching laid through a milled steel-shim stencil, sacrificial PVA moulds."
+ },
+ "roberts2021module": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "linear"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-bars"
+  ],
+  "band_mhz": [
+   1.17,
+   3.87
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "mould-making",
+   "cast-matching",
+   "conductive-epoxy-bond",
+   "pcb-design",
+   "cast-backing",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "tungsten-powder",
+   "araldite",
+   "silver-epoxy",
+   "pva",
+   "pla",
+   "fr4-pcb",
+   "ribbon-cable",
+   "copper-foil",
+   "solder"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "3d-printer-fdm",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "16-element PZT-bar module: W/Araldite matching blade-coated in 1.165 mm PVA mould slots, conductive-epoxy to PCB."
+ },
+ "roberts2023openust": {
+  "kind": [
+   "array",
+   "system"
+  ],
+  "array_layout": [
+   "ring"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-bars"
+  ],
+  "band_mhz": [
+   1.2,
+   1.2
+  ],
+  "actions": [
+   "buy-elements",
+   "3d-print-fdm",
+   "mould-making",
+   "cast-matching",
+   "press-matching",
+   "conductive-epoxy-bond",
+   "pcb-design",
+   "cast-backing",
+   "vacuum-degas",
+   "pot-silicone",
+   "impedance-measurement",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "tungsten-powder",
+   "araldite",
+   "aptflex",
+   "silver-epoxy",
+   "pla",
+   "pva",
+   "fr4-pcb",
+   "ribbon-cable"
+  ],
+  "equipment": [
+   "3d-printer-fdm",
+   "vacuum-chamber",
+   "vna-impedance-analyzer",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": "£2k per 256-element array",
+  "summary": "256-element open-source ring from off-the-shelf PZT bars, no dicing saw; PVA sacrificial moulds, W/Araldite layers."
+ },
+ "rodrigues20212d": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate",
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   0.48,
+   0.48
+  ],
+  "actions": [
+   "buy-elements",
+   "dice-and-fill",
+   "conductive-epoxy-bond",
+   "solder-wires",
+   "cast-matching",
+   "lap-matching",
+   "cast-backing",
+   "electrical-tuning",
+   "impedance-measurement",
+   "pulse-echo-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "araldite",
+   "alumina-powder",
+   "silver-epoxy",
+   "cyanoacrylate",
+   "pvc-acrylic",
+   "rtv-silicone",
+   "inductor",
+   "solder"
+  ],
+  "equipment": [
+   "precision-saw",
+   "lapping-plate",
+   "polishing",
+   "soldering-iron",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "oscilloscope",
+   "water-tank"
+  ],
+  "complexity": 4,
+  "diy_relevance": 3,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "4x4 1-3 composite array from a diced Pz37 plate; uncut over-layer keeps electrodes, 330 uH series inductor tuning."
+ },
+ "shen2021improved": {
+  "kind": [
+   "modelling",
+   "single-element",
+   "measurement"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   11.3,
+   19.63
+  ],
+  "actions": [
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "impedance-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "silver-epoxy",
+   "epotek-301",
+   "coax"
+  ],
+  "equipment": [
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "LTspice Leach model with lossy lines for layers and coax; cable RLGC from open/short VNA measurement."
+ },
+ "sherrit2007characterization": {
+  "kind": [
+   "material",
+   "measurement",
+   "modelling"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "pzt-disc",
+   "pzt-plate"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "impedance-measurement",
+   "material-characterisation",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite"
+  ],
+  "equipment": [
+   "vna-impedance-analyzer"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "Extract kt, c33D, epsilonS and losses from an impedance sweep (fs, fp) and build BVD/Mason/KLM models."
+ },
+ "smets2026opensource": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "lens"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   0.4,
+   0.45
+  ],
+  "actions": [
+   "buy-elements",
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "3d-print-sla",
+   "hydrophone-measurement",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "sla-resin"
+  ],
+  "equipment": [
+   "3d-printer-sla",
+   "function-generator",
+   "hydrophone",
+   "water-tank"
+  ],
+  "complexity": 2,
+  "diy_relevance": 1,
+  "stack_fit": "out-of-band",
+  "cost": "95-125 EUR per unit",
+  "summary": "1.5 g rodent TUS transducer from Thorlabs piezo, end cup and vacuum epoxy in a resin-printed threaded shell."
+ },
+ "stevenson2024miniaturised": {
+  "kind": [
+   "single-element",
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "fresnel-lens"
+  ],
+  "piezo": [
+   "pzt-disc",
+   "lead-free"
+  ],
+  "band_mhz": [
+   1.5,
+   2.0
+  ],
+  "actions": [
+   "buy-elements",
+   "lap",
+   "spin-coat-electrodes",
+   "conductive-epoxy-bond",
+   "3d-print-sla",
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "electrical-tuning",
+   "wind-transformer",
+   "impedance-measurement",
+   "hydrophone-measurement",
+   "material-characterisation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "lead-free-ceramic",
+   "silver-ink",
+   "silver-paste",
+   "silver-epoxy",
+   "sla-resin",
+   "cyanoacrylate",
+   "epoxy-generic",
+   "glass-microballoons",
+   "transformer",
+   "coax",
+   "latex",
+   "metal-housing",
+   "ferrite-core"
+  ],
+  "equipment": [
+   "lapping-plate",
+   "polishing",
+   "spin-coater",
+   "oven",
+   "3d-printer-sla",
+   "vna-impedance-analyzer",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "pulser-receiver"
+  ],
+  "complexity": 3,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Lapped Ferroperm discs, spin-coated silver ink, mSLA StrongX Fresnel lens CA-bonded; ferrite transformer matching; resin acoustics table."
+ },
+ "stevenson2025fresnel": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "fresnel-lens"
+  ],
+  "piezo": [
+   "pzt-disc",
+   "lead-free"
+  ],
+  "band_mhz": [
+   1.5,
+   1.5
+  ],
+  "actions": [
+   "buy-elements",
+   "lap",
+   "spin-coat-electrodes",
+   "conductive-epoxy-bond",
+   "3d-print-sla",
+   "thin-nonconductive-bond",
+   "cast-backing",
+   "electrical-tuning",
+   "wind-transformer",
+   "impedance-measurement",
+   "hydrophone-measurement",
+   "material-characterisation",
+   "simulation"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "lead-free-ceramic",
+   "silver-ink",
+   "silver-epoxy",
+   "sla-resin",
+   "cyanoacrylate",
+   "epoxy-generic",
+   "glass-microballoons",
+   "transformer",
+   "ferrite-core"
+  ],
+  "equipment": [
+   "lapping-plate",
+   "spin-coater",
+   "oven",
+   "3d-printer-sla",
+   "vna-impedance-analyzer",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "pulser-receiver"
+  ],
+  "complexity": 3,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "f/1 focused 1.5 MHz disc behind hobby-mSLA StrongX Fresnel lens; microballoon backing, transformer match to 50 ohm."
+ },
+ "sunol2018immersion": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   2.02,
+   2.02
+  ],
+  "actions": [
+   "buy-elements",
+   "solder-wires",
+   "machine-housing",
+   "cast-matching",
+   "lap-matching",
+   "impedance-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "pvc-acrylic",
+   "solder"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "polishing",
+   "vna-impedance-analyzer",
+   "oscilloscope",
+   "water-tank"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "Catalogue APC 850 disc, air-backed paraboloid cavity, hardware-store epoxy matching layer: simplest 2 MHz flat immersion build."
+ },
+ "troge2010properties": {
+  "kind": [
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "n/a"
+  ],
+  "piezo": [
+   "n/a"
+  ],
+  "band_mhz": null,
+  "actions": [
+   "vacuum-degas",
+   "cast-matching",
+   "material-characterisation"
+  ],
+  "materials": [
+   "uv-epoxy",
+   "epoxy-generic",
+   "polymer-microspheres",
+   "other-filler"
+  ],
+  "equipment": [
+   "vacuum-chamber",
+   "hotplate",
+   "pulser-receiver",
+   "oscilloscope",
+   "uv-lamp"
+  ],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "n/a",
+  "cost": null,
+  "summary": "UV-cured epoxy blends plus Expancel or BaSO4 fillers: matching-layer Z recipe table 0.88-6.26 MRayl; tungsten inhibits UV cure."
+ },
+ "wang2015flexible": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "linear",
+   "flexible"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-bars"
+  ],
+  "band_mhz": [
+   2.14,
+   2.4
+  ],
+  "actions": [
+   "flex-pcb",
+   "dice",
+   "sputter-electrodes",
+   "wire-bond",
+   "pot-silicone",
+   "pole",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "polyimide-flex",
+   "gold-electrode",
+   "silver-paste",
+   "pdms",
+   "silicone-oil"
+  ],
+  "equipment": [
+   "cleanroom",
+   "spin-coater",
+   "sputter-coater",
+   "dicing-saw",
+   "hotplate",
+   "poling-supply",
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "oscilloscope"
+  ],
+  "complexity": 5,
+  "diy_relevance": 1,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "16 PZT blocks in DRIE-etched polyimide holes, sputtered Ti/Au, PDMS-wrapped: flexible waterproof 2.2 MHz array, cleanroom process."
+ },
+ "wang2021evolvable": {
+  "kind": [
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "fresnel-lens"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   5.46,
+   5.48
+  ],
+  "actions": [
+   "buy-elements",
+   "solder-wires",
+   "sputter-electrodes",
+   "cast-backing",
+   "simulation",
+   "3d-print-sla",
+   "impedance-measurement",
+   "pulse-echo-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epotek-301",
+   "sla-resin",
+   "gold-electrode",
+   "metal-housing",
+   "solder"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "sputter-coater",
+   "3d-printer-sla",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "SLA-printed Fresnel lens glued on a flat 25 mm 5 MHz PZT-4 disc; focus valid only for multi-cycle bursts."
+ },
+ "wang2026nickelfoam": {
+  "kind": [
+   "material",
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   4.46,
+   4.52
+  ],
+  "actions": [
+   "dice-and-fill",
+   "lap",
+   "sputter-electrodes",
+   "cast-matching",
+   "lap-matching",
+   "cast-backing",
+   "centrifuge",
+   "vacuum-degas",
+   "thin-nonconductive-bond",
+   "simulation",
+   "material-characterisation",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "epoxy-generic",
+   "tungsten-powder",
+   "nickel-foam",
+   "alumina-powder",
+   "gold-electrode"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "sputter-coater",
+   "centrifuge",
+   "vacuum-chamber",
+   "press-clamp",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "W-epoxy centrifuged into 100 PPI nickel foam: 3x attenuation of plain W-epoxy, so 5 mm backing replaces 16.5 mm."
+ },
+ "wilson2024local": {
+  "kind": [
+   "material",
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   2.0,
+   2.0
+  ],
+  "actions": [
+   "buy-elements",
+   "solder-wires",
+   "cast-backing",
+   "graded-layer",
+   "cast-matching",
+   "lap-matching",
+   "3d-print-sla",
+   "simulation",
+   "material-characterisation",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "araldite",
+   "tungsten-powder",
+   "sla-resin",
+   "solder"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "oven",
+   "polishing",
+   "3d-printer-sla",
+   "oscilloscope"
+  ],
+  "complexity": 2,
+  "diy_relevance": 3,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Craft-tool W/Araldite 2020 recipes: mix at 30 C then add W; gravity-settled graded backing; SLA housings watertight, FDM leaks."
+ },
+ "woerdman2023neurostimulator": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix",
+   "flexible"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   3.3,
+   4.6
+  ],
+  "actions": [
+   "buy-elements",
+   "flex-pcb",
+   "acf-bond",
+   "dice",
+   "mould-making",
+   "3d-print-sla",
+   "pot-silicone",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "acf",
+   "silver-paste",
+   "aluminium-electrode",
+   "polyimide-flex",
+   "sylgard-184",
+   "sla-resin"
+  ],
+  "equipment": [
+   "cleanroom",
+   "dicing-saw",
+   "hotplate",
+   "3d-printer-sla",
+   "oven",
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 5,
+  "diy_relevance": 1,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "PZT-5A sheet on cleanroom polyimide flex via hand-rolled ACF at 60 C, two-sided dicing at 0.3 mm/s; pillars shift to bar mode."
+ },
+ "xue2023vagus": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix",
+   "flexible"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate",
+   "pmn-pt"
+  ],
+  "band_mhz": [
+   1.68,
+   3.4
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "flex-pcb",
+   "acf-bond",
+   "dice",
+   "parylene-coating",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pmn-pt",
+   "acf",
+   "silver-paste",
+   "aluminium-electrode",
+   "fr4-pcb",
+   "polyimide-flex",
+   "parylene",
+   "epotek-301"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "acf-bonder",
+   "hotplate",
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "Air-kerf PZT 2-D arrays ACF-flip-chipped onto via-in-pad PCB/flex; pre-dice plus double-pitch dicing keeps all pillars."
+ },
+ "yddal2014opensource": {
+  "kind": [
+   "system",
+   "single-element"
+  ],
+  "array_layout": [
+   "multi-element-holder"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   1.08,
+   1.17
+  ],
+  "actions": [
+   "buy-elements",
+   "solder-wires",
+   "conductive-epoxy-bond",
+   "silver-paint-electrodes",
+   "cast-backing",
+   "vacuum-degas",
+   "3d-print-sla",
+   "electrical-tuning",
+   "wind-transformer",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "epoxy-generic",
+   "glass-microballoons",
+   "silver-epoxy",
+   "silver-paste",
+   "coax",
+   "metal-housing",
+   "sla-resin",
+   "transformer",
+   "solder",
+   "ferrite-core"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "vacuum-chamber",
+   "3d-printer-sla",
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "motion-stage",
+   "oscilloscope"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": "EUR 220 consumables per 6-element device",
+  "summary": "Six 1 MHz PZ26 discs, glass-bubble backing, 3D-printed frame; 2.25:1 transmission-line-transformer match tripled pressure."
+ },
+ "yildiz2024driving": {
+  "kind": [
+   "electronics",
+   "system",
+   "array"
+  ],
+  "array_layout": [
+   "ring",
+   "multi-element-holder"
+  ],
+  "focus": [
+   "electronic"
+  ],
+  "piezo": [
+   "pzt-disc",
+   "pvdf"
+  ],
+  "band_mhz": [
+   0.1,
+   1.0
+  ],
+  "actions": [
+   "electronics-design",
+   "pcb-design",
+   "electrical-tuning",
+   "tr-protection",
+   "impedance-measurement",
+   "hydrophone-measurement",
+   "3d-print-polyjet"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pvdf",
+   "polyjet-resin",
+   "inductor",
+   "fr4-pcb"
+  ],
+  "equipment": [
+   "vna-impedance-analyzer",
+   "function-generator",
+   "hydrophone",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 3,
+  "diy_relevance": 2,
+  "stack_fit": "out-of-band",
+  "cost": "$32 per channel",
+  "summary": "Cheap 0-150 V unipolar sub-1 MHz driver, 16-element dome array, MD0101 T/R limiter, switchable L-network matching bank."
+ },
+ "zapf2017diceandfill": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "sparse-2d"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-plate"
+  ],
+  "band_mhz": [
+   2.0,
+   2.5
+  ],
+  "actions": [
+   "buy-elements",
+   "flex-pcb",
+   "conductive-epoxy-bond",
+   "dice",
+   "mould-making",
+   "cast-backing",
+   "vacuum-degas",
+   "parylene-coating",
+   "simulation",
+   "impedance-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "silver-epoxy",
+   "polyimide-flex",
+   "polyurethane",
+   "tungsten-powder",
+   "rogers-laminate",
+   "parylene",
+   "pvc-acrylic"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "oven",
+   "centrifuge",
+   "vacuum-chamber",
+   "vna-impedance-analyzer",
+   "hydrophone",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "PZT slabs silver-glued on flex, sawn to octagons in place, PU-W plugs in conical PVC holes, TMM4 matching."
+ },
+ "zhu2022gradient": {
+  "kind": [
+   "single-element",
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "1-3-composite",
+   "pmn-pt"
+  ],
+  "band_mhz": [
+   2.98,
+   3.06
+  ],
+  "actions": [
+   "dice-and-fill",
+   "lap",
+   "sputter-electrodes",
+   "graded-layer",
+   "cast-matching",
+   "centrifuge",
+   "cast-backing",
+   "simulation",
+   "material-characterisation",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "pmn-pt",
+   "epotek-301",
+   "tungsten-powder",
+   "gold-electrode",
+   "metal-housing",
+   "coax"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "polishing",
+   "sputter-coater",
+   "centrifuge",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "Centrifuge-sedimented W/Epo-Tek 301 exponential-gradient matching layer, 0.2 mm: 3 MHz 1-3 transducer reaches 137-175 % bandwidth."
+ },
+ "zhu2022increasing": {
+  "kind": [
+   "single-element",
+   "material"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "1-3-composite",
+   "pmn-pt"
+  ],
+  "band_mhz": [
+   3.0,
+   3.1
+  ],
+  "actions": [
+   "dice-and-fill",
+   "lap",
+   "sputter-electrodes",
+   "pole",
+   "vacuum-degas",
+   "cast-backing",
+   "centrifuge",
+   "cast-matching",
+   "lap-matching",
+   "simulation",
+   "material-characterisation",
+   "impedance-measurement",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "pmn-pt",
+   "epotek-301",
+   "tungsten-powder",
+   "alumina-powder",
+   "other-filler",
+   "gold-electrode",
+   "silicone-oil",
+   "metal-housing",
+   "coax"
+  ],
+  "equipment": [
+   "dicing-saw",
+   "lapping-plate",
+   "sputter-coater",
+   "poling-supply",
+   "hv-amplifier",
+   "function-generator",
+   "centrifuge",
+   "vacuum-chamber",
+   "vna-impedance-analyzer",
+   "pulser-receiver",
+   "water-tank",
+   "oscilloscope"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-tuning",
+  "cost": null,
+  "summary": "AC triangular-wave poling of 1-3 composites lifts d33/kt and bandwidth; plus Z-vs-fraction curves for W/Pb/Al2O3-epoxy."
+ }
+}

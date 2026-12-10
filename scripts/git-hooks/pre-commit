@@ -8,3 +8,9 @@ if [ -n "$bad$big" ]; then
   echo "Keep them git-ignored and record the source URL in the relevant INDEX.md." >&2
   exit 1
 fi
+
+# tags.json must validate against the vocabulary
+if git diff --cached --name-only | grep -q 'data/articles/tags'; then
+  python3 scripts/build_tags.py --check | grep '^ERROR' && { echo "pre-commit: tags.json invalid (python3 scripts/build_tags.py)" >&2; exit 1; }
+fi
+exit 0

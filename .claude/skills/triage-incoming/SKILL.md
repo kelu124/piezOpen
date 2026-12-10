@@ -16,6 +16,6 @@ description: Process files the owner dropped in incoming/ (git-ignored) — iden
    - Free-text note/instruction from the owner → read it, act on it, add to TODO.
 3. Tick the matching box in `ACTION_LUC.md` (and update the INDEX row status to `fetched (owner)`).
    Add a TODO item `paper-to-guide <key>` for each new relevant source.
-3b. For each new article run the `paper-onepager` skill (`onepagers/<key>.md`) and `python3 scripts/build_materials.py`.
+3b. For each new article run the `paper-onepager` skill (one-pager + tags.json entry) (`onepagers/<key>.md`) and `python3 scripts/build_materials.py`.
 4. Leave `incoming/` empty (moved, not copied) unless the owner wants otherwise.
 5. Commit with `commit-and-log` (`data: triage incoming (<n> items)`).

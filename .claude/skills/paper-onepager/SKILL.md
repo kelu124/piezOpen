@@ -18,7 +18,9 @@ without re-reading it. Facts only, each with a locator (§, Fig., Table, page). 
    `piezo`, `epoxy-adhesive`, `conductive`, `silicone-encapsulant`, `backing`, `matching`, `lens`,
    `filler-powder`, `housing-3dprint`, `cable-connector`, `other`.
    No `|` inside cells (write "abs Z" not "|Z|").
-4. Run `python3 scripts/build_materials.py` and commit both (`commit-and-log`, area `lit`).
+4. **Tag it** in `data/articles/tags.json` following `tags.md` (this folder) — controlled vocabulary in
+   `data/articles/tags_vocab.json`; run `python3 scripts/build_tags.py` (validates, rewrites `TAGS.md`).
+5. Run `python3 scripts/build_materials.py` and commit both (`commit-and-log`, area `lit`).
 
 The SessionStart hook (`scripts/check_onepagers.sh`, wired in `.claude/settings.json`) lists PDFs
 in `data/articles/` that have no one-pager yet.

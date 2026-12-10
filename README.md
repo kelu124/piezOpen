@@ -14,6 +14,7 @@ Every claim here cites a paper key plus a section, figure or table. Our own reas
 |---|---|
 | Articles in hand | **52 PDFs** (local only, never committed) — catalogue in [`data/articles/INDEX.md`](data/articles/INDEX.md) |
 | One-pagers | **52 / 52**: one page of transducer-making intel per article in [`onepagers/`](onepagers/) |
+| Article tags | [`TAGS.md`](TAGS.md): every article tagged by kind, layout, focus, piezo, band, actions, materials, equipment, **complexity 1–5**, fit with our stack, with a **Doable builds** shortlist |
 | Materials tracker | [`materials.md`](materials.md): **413 rows** (piezo, epoxies, conductive pastes, silicones, backing, matching, lenses, fillers, 3D-print resins, cables), each linked to its source |
 | Literature notes + build guides | 6 detailed notes in [`literature/`](literature/), 6 guides + the synthesis [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) |
 | Literature review | [`literature/REVIEW.md`](literature/REVIEW.md) |
@@ -21,6 +22,8 @@ Every claim here cites a paper key plus a section, figure or table. Our own reas
 | DIY projects & tools | 27 entries in [`data/projects/INDEX.md`](data/projects/INDEX.md); no hobbyist MHz transducer builds exist on GitHub, only design and simulation tools |
 
 ## Where to start
+
+- **Filter by what you can build:** [`TAGS.md`](TAGS.md) → *Doable builds* lists in-band single-element/array builds that need at most maker-lab tools (complexity ≤ 3).
 
 - **The reference build:** [`onepagers/casavant2026accessible.md`](onepagers/casavant2026accessible.md) covers Casavant's 2026 Penn State thesis, *Development of an Accessible Ultrasound Tomography System*.
   - A 16-element, 1.3 MHz array for about $22 of parts.
@@ -71,6 +74,7 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
 ## How it works
 
 - **Drop files in `incoming/`.** It is git-ignored. Claude files each PDF under `data/articles/<key>.pdf`, ticks it in `ACTION_LUC.md` and writes its one-pager.
+- **Whenever a tool call touches articles, one-pagers or tags**, a hook (`scripts/hook_article_check.py`) regenerates `TAGS.md` and flags untagged articles.
 - **At the start of each Claude Code session** a hook runs `scripts/check_onepagers.sh`, which lists articles without a one-pager and anything waiting in `incoming/`.
 - **Original PDFs never reach GitHub.** `.gitignore` excludes them, and `scripts/git-hooks/pre-commit` and `pre-push` refuse binaries and any file over 1 MB.
 - **Scripts in `scripts/`:**
@@ -79,6 +83,7 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
   - `oa_search.py`: OpenAlex keyword search
   - `fetch_oa.py`: fetches open-access copies
   - `build_materials.py`: rebuilds `materials.md` from the one-pagers
+  - `build_tags.py`: validates `data/articles/tags.json`, rebuilds `TAGS.md`
 - **Repo skills** in [`.claude/skills/`](.claude/skills/): `triage-incoming`, `fetch-paper`, `paper-onepager`, `paper-to-guide`, `literature-snowball`, `transducer-design`, `commit-and-log`.
 - **Commit log:** one note per pushed commit in [`.claude/commits/`](.claude/commits/). Conventions are in [`CLAUDE.md`](CLAUDE.md).
 
@@ -88,6 +93,7 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
 README.md            this file
 ACTION_LUC.md        papers to download by hand (checklist)
 materials.md         materials tracker (generated)
+TAGS.md              article tags table (generated)
 onepagers/<key>.md   one page of build intel per article
 literature/          REVIEW.md + detailed notes
 guides/              build guides (+ SINGLE_ELEMENT.md synthesis)
