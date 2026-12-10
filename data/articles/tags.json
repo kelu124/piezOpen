@@ -133,6 +133,82 @@
   "cost": null,
   "summary": "Water characterisation of 18-fibre USCT arrays: 2.6 MHz, 134% BW; FE needs fitted constants and measured losses."
  },
+ "barakat2023backing": {
+  "kind": [
+   "material",
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pvdf"
+  ],
+  "band_mhz": [
+   10.1,
+   15.2
+  ],
+  "actions": [
+   "cast-backing",
+   "material-characterisation",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pvdf",
+   "other-filler"
+  ],
+  "equipment": [
+   "oven",
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 2,
+  "diy_relevance": 1,
+  "stack_fit": "out-of-band",
+  "cost": null,
+  "summary": "Solvent-cast PVAc with 0.5-2 wt% Ag-Sn-Cu-Pt dental alloy powder as PVDF backing; broadens band, impedance data implausible."
+ },
+ "barakat2023matching": {
+  "kind": [
+   "material",
+   "single-element"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "flat"
+  ],
+  "piezo": [
+   "pzt-disc"
+  ],
+  "band_mhz": [
+   2.0,
+   6.0
+  ],
+  "actions": [
+   "cast-backing",
+   "pulse-echo-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "parylene",
+   "epoxy-generic",
+   "tungsten-powder"
+  ],
+  "equipment": [
+   "pulser-receiver",
+   "oscilloscope"
+  ],
+  "complexity": 3,
+  "diy_relevance": 1,
+  "stack_fit": "direct",
+  "cost": null,
+  "summary": "Metal (Cu, Ag, alumina) plus parylene mass-spring matching layers on 2-6 MHz PZT contact probes; Cu/parylene best; no process detail."
+ },
  "boujenoui2025advances": {
   "kind": [
    "review",
@@ -662,6 +738,54 @@
   "cost": "~$80 per element",
   "summary": "Bought pre-focused Del Piezo PZT bowls, air-backed, epoxied into 3D-printed housing; no matching network needed (31-59 ohm)."
  },
+ "hu2023protocol": {
+  "kind": [
+   "single-element",
+   "system"
+  ],
+  "array_layout": [
+   "none"
+  ],
+  "focus": [
+   "curved-piezo"
+  ],
+  "piezo": [
+   "pzt-bowl"
+  ],
+  "band_mhz": [
+   1.5,
+   6.0
+  ],
+  "actions": [
+   "buy-elements",
+   "solder-wires",
+   "3d-print-fdm",
+   "vacuum-degas",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "solder",
+   "coax",
+   "devcon-epoxy",
+   "pla"
+  ],
+  "equipment": [
+   "soldering-iron",
+   "3d-printer-fdm",
+   "centrifuge",
+   "vacuum-chamber",
+   "function-generator",
+   "hv-amplifier",
+   "hydrophone",
+   "water-tank"
+  ],
+  "complexity": 2,
+  "diy_relevance": 2,
+  "stack_fit": "direct",
+  "cost": "$80 per element",
+  "summary": "Step-by-step build of the Del Piezo bowl FUS device: alcohol-clean, solder split coax, epoxy joints, PLA housing, open STLs."
+ },
  "jang2016double": {
   "kind": [
    "single-element"
@@ -780,6 +904,69 @@
   "stack_fit": "direct",
   "cost": null,
   "summary": "Crossed-electrode 1-3 composite with polyimide flex as matching layer, graded-poling apodisation, +/-100 V pulser; documents bond/exotherm failures."
+ },
+ "kang2022interposer": {
+  "kind": [
+   "array"
+  ],
+  "array_layout": [
+   "2d-matrix"
+  ],
+  "focus": [
+   "electronic"
+  ],
+  "piezo": [
+   "pzt-plate",
+   "1-3-composite"
+  ],
+  "band_mhz": [
+   4.5,
+   10.0
+  ],
+  "actions": [
+   "buy-elements",
+   "pcb-design",
+   "3d-print-sla",
+   "centrifuge",
+   "conductive-epoxy-bond",
+   "lap",
+   "dice",
+   "dice-and-fill",
+   "cast-matching",
+   "lap-matching",
+   "sputter-electrodes",
+   "pulse-echo-measurement",
+   "hydrophone-measurement"
+  ],
+  "materials": [
+   "pzt-ceramic",
+   "pzt-composite",
+   "silver-epoxy",
+   "epotek-301",
+   "epoxy-generic",
+   "other-filler",
+   "sla-resin",
+   "gold-electrode",
+   "abs",
+   "fr4-pcb"
+  ],
+  "equipment": [
+   "3d-printer-sla",
+   "centrifuge",
+   "oven",
+   "lapping-plate",
+   "dicing-saw",
+   "sputter-coater",
+   "pulser-receiver",
+   "hydrophone",
+   "water-tank",
+   "motion-stage"
+  ],
+  "complexity": 4,
+  "diy_relevance": 2,
+  "stack_fit": "needs-preamp",
+  "cost": null,
+  "summary": "16x16 arrays on one HDI-PCB via 3D-printed pitch-shifting interposer filled with centrifuged silver epoxy as wiring plus backing."
  },
  "kim2023rapid": {
   "kind": [

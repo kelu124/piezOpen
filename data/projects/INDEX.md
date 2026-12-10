@@ -29,3 +29,4 @@
 | minus | minus — kelu124 | https://github.com/kelu124/minus | PIC32AK + rp2350 ultrasound platform | NOASSERTION | owner's project; electronics |
 | wulpus | wulpus-pro-max — Sergio5714 | https://github.com/Sergio5714/wulpus-pro-max | wearable low-power ultrasound platform | not stated | electronics |
 | awesome-openwater | awesome-openwater — OpenwaterHealth | https://github.com/OpenwaterHealth/awesome-openwater | curated list (Open-LIFU ecosystem) | CC0-1.0 | no transducer fabrication content found |
+| hu-stereotactic | stereotactic-system — ChenUltrasoundLabWUSTL | https://github.com/ChenUltrasoundLabWUSTL/stereotactic-system | design files for the $80 3D-printed focused transducer + stereotactic frame (hu2022affordable / hu2023protocol) | not checked | single-element focused build — CAD for housing |

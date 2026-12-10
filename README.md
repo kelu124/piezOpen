@@ -12,14 +12,14 @@ Every claim here cites a paper key plus a section, figure or table. Our own reas
 
 | | |
 |---|---|
-| Articles in hand | **52 PDFs** (local only, never committed) — catalogue in [`data/articles/INDEX.md`](data/articles/INDEX.md) |
-| One-pagers | **52 / 52**: one page of transducer-making intel per article in [`onepagers/`](onepagers/) |
+| Articles in hand | **56 PDFs** (local only, never committed) — catalogue in [`data/articles/INDEX.md`](data/articles/INDEX.md) |
+| One-pagers | **56 / 56**: one page of transducer-making intel per article in [`onepagers/`](onepagers/) |
 | Article tags | [`TAGS.md`](TAGS.md): every article tagged by kind, layout, focus, piezo, band, actions, materials, equipment, **complexity 1–5**, fit with our stack, with a **Doable builds** shortlist |
-| Materials tracker | [`materials.md`](materials.md): **413 rows** (piezo, epoxies, conductive pastes, silicones, backing, matching, lenses, fillers, 3D-print resins, cables), each linked to its source |
+| Materials tracker | [`materials.md`](materials.md): **444 rows** (piezo, epoxies, conductive pastes, silicones, backing, matching, lenses, fillers, 3D-print resins, cables), each linked to its source |
 | Literature notes + build guides | 6 detailed notes in [`literature/`](literature/), 6 guides + the synthesis [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) |
 | Literature review | [`literature/REVIEW.md`](literature/REVIEW.md) |
-| Papers to download by hand | **47 open / 55** in [`ACTION_LUC.md`](ACTION_LUC.md) |
-| DIY projects & tools | 27 entries in [`data/projects/INDEX.md`](data/projects/INDEX.md); no hobbyist MHz transducer builds exist on GitHub, only design and simulation tools |
+| Papers to download by hand | **43 open / 55** in [`ACTION_LUC.md`](ACTION_LUC.md) |
+| DIY projects & tools | 28 entries in [`data/projects/INDEX.md`](data/projects/INDEX.md); no hobbyist MHz transducer builds exist on GitHub, only design and simulation tools |
 
 ## Where to start
 
@@ -43,18 +43,12 @@ Every claim here cites a paper key plus a section, figure or table. Our own reas
 Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
 
 - [ ] **Reach out to Taylor S. Casavant** (Penn State, Almekkawy Ultrasound Lab).
-  - His future-work plan (§4.1.1) is what the quad_fpga stack already does: FPGA-generated bursts, a high-voltage transmit stage, and multi-channel ADCs synchronised with transmit so all 16 receive elements are read at once.
+  - His future-work plan (§4.1.1) is what the quad_fpga stack already does: FPGA-generated bursts, a high-voltage transmit stage, and multi-channel ADCs synchronised with transmit.
   - Offer the boards and gateware. They would also fix his transmit-to-receive pickup of about 4 Vpp (§3.1.3).
   - Ask him for the Javid 2024 procedure paper and for C0 and impedance data on his elements.
   - Talking points are in [the one-pager](onepagers/casavant2026accessible.md), under "Fit with our stack".
-- [ ] **Download the 47 remaining papers** listed in [`ACTION_LUC.md`](ACTION_LUC.md) and drop them in `incoming/`. Start with P1:
-  - `roberts2023phd` (the open-UST thesis, UCL)
-  - `javid2024modular` (the procedure Casavant follows)
-  - `hu2023protocol`, `kim2014rapid`, `woodacre2018lowcost`, `roberts2022matching`, `mitra2024volumetric`
-  - the supplement of `smets2026opensource`
-
-  Then P2 (17 material recipes), P3 (11) and rounds 2–3 (11).
-- [ ] **Build and measure** variant B of [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) (3.5 MHz, Ø10–12.7 mm). Feed back an impedance sweep and a pulse-echo trace.
+- [ ] **Get the next papers.** See [What to get next](#what-to-get-next) below. 43 are still open in [`ACTION_LUC.md`](ACTION_LUC.md).
+- [ ] **Build and measure** variant B of [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) (3.5 MHz, Ø10–12.7 mm). Feed back an impedance sweep and a pulse-echo trace. For a quicker focused first build, Hu's step-by-step protocol ([`hu2023protocol`](onepagers/hu2023protocol.md)) takes 0.5–1 h with a bought PZT bowl. Its CAD is on [GitHub](https://github.com/ChenUltrasoundLabWUSTL/stereotactic-system).
 - [ ] **Shopping list** from [`materials.md`](materials.md) once the guides settle. Best-sourced so far:
   - Liqcreate StrongX resin
   - Araldite 2020 with 25 µm Goodfellow tungsten
@@ -62,7 +56,57 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
   - MG Chemicals 8331 silver epoxy
   - Epo-Tek 301
   - APC 850 plates
-- [ ] On any new clone, run `git config core.hooksPath scripts/git-hooks` once to enable the guard that refuses to commit or push PDFs and other binaries.
+- [ ] On any new clone, run `git config core.hooksPath scripts/git-hooks` once to enable the PDF and binary guard.
+
+## What to get next
+
+Save each as `<key>.pdf`, or any name, and drop it in `incoming/`. Check that you saved the **PDF**: Elsevier sometimes saves a "security verification" HTML page instead.
+Last drop (2026-12-10): `kang2022interposer`, `hu2023protocol`, `barakat2023matching`, `barakat2023backing` were filed. Five other files were copies of papers already here.
+
+**1. Highest value: these feed the next build guides**
+
+| key | why | where |
+|---|---|---|
+| `roberts2023phd` | open-UST PhD thesis: the prototyping of backing and matching that the paper leaves out | [UCL Discovery](https://discovery.ucl.ac.uk/id/eprint/10180081) (free; blocks bots) |
+| `javid2024modular` | the 16-element PZT-on-PCB procedure that Casavant follows step by step | search the title "A modular 16-channel high-voltage ultrasound phased array system for therapeutic medical applications" (*Neuroelectronics* 2024), or ask Casavant |
+| `smets2026opensource-supp` | the **supplementary file** of Smets 2026. The main letter is already here; the build details are in the supplement | [article page](https://doi.org/10.1016/j.brs.2026.103087), Supplementary data |
+| `kim2014rapid` | rapid prototyping of focused transducers | [IEEE](https://doi.org/10.1109/tuffc.2014.3070) |
+| `woodacre2018lowcost` | low-cost array build | [IEEE](https://doi.org/10.1109/tuffc.2018.2869689) |
+| `roberts2022matching` | how open-UST deposits its matching layer, and how much elements vary | [IEEE](https://doi.org/10.1109/ius54386.2022.9957739) (maybe also on UCL Discovery) |
+
+**2. Free, about one click each** (blocked for bots only)
+
+- **Materials:**
+  - `hidayat2023tungsten` [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2590048X23001413)
+  - `hidayat2024control` [doi](https://doi.org/10.1016/j.jsamd.2024.100793)
+  - `nicolaides2010effect` [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1875389210001355)
+  - `bakaric2021measurement` [JASA](https://pubs.aip.org/asa/jasa/article-pdf/150/4/2798/18627085/2798_1_10.0006668.pdf)
+  - `maimbourg20183dprinted` [IOP](https://iopscience.iop.org/article/10.1088/1361-6560/aaa037/pdf)
+  - `pramanik2019effective` [IOP](https://doi.org/10.1088/1361-665x/ab350a)
+  - `fei2015matching` [AIP](https://doi.org/10.1063/1.4931703)
+  - `islam2014understanding` [IOP](https://doi.org/10.1088/0964-1726/23/12/125037)
+- **Electronics and measurement:**
+  - `garciarodriguez2010low` [doi](https://doi.org/10.1016/j.phpro.2010.01.132)
+  - `bertoluzzo2025fft` [IEEE Access](https://doi.org/10.1109/access.2025.3609970)
+  - `lewis2008costeffective` [IOP](https://doi.org/10.1088/0957-0233/19/10/105102)
+  - `harris2022hydrophone` [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10079648/)
+- **Arrays:**
+  - `sun2025high` [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12182227/)
+  - `wei2022sparse` [Erasmus](https://pure.eur.nl/en/publications/120daa07-8ae5-4e90-9189-f0e8812383ec)
+  - `chen2022laser` [IEEE OJ-UFFC](https://doi.org/10.1109/ojuffc.2022.3188746)
+  - `zapf2026commissioning` [KITopen](https://doi.org/10.5445/ir/1000195511)
+
+**3. Paywalled: needs a library login or an email to the authors**
+
+- **Material recipes:**
+  - `eames2009filled`, `eames2007p3k3`, `grewe1990acoustic`, `wang2001high`, `zhou2009aluminaepoxy`
+  - `tiefensee2009nanocomposite`, `toda2010multilayer`, `toda2012detailed`, `park2020acoustic`
+  - `sun2022az31b`, `itsumi2009low`, `zia2022estimation`
+- **Classics and arrays:**
+  - `desilets1978efficient`, `kossoff1966effects`, `nascimento2003influence`, `greenstein1997mhz`
+  - `mitra2024volumetric`, `angerer2020semiautomated`, `zapf2018singlefiber`, `smiley2019conformal`, `taghaddos2018bnt`
+
+Links for all of these are in [`ACTION_LUC.md`](ACTION_LUC.md).
 
 ## Next on Claude's side
 
