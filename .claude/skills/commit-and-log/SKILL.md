@@ -8,6 +8,8 @@ description: Commit and push work in the piezOpen repo, write the matching note 
 1. `git status` — check nothing from `incoming/` or large binaries is staged (they are git-ignored; if one shows up, fix `.gitignore` instead of committing it).
 2. Update `.claude/TODO.md` (tick/remove done items, add new ones discovered) and append to
    `.claude/DONE.md`: `- YYYY-MM-DD — <what was done> (<files>)`.
+2b. At each main step, refresh `README.md`: the **Status** table (counts: PDFs, one-pagers,
+   materials rows, open ACTION_LUC items) and **Actions for Luc** (mirror the *Owner* section of TODO.md).
 3. Stage and commit with a conventional message: `<area>: <summary>` where area ∈
    `scaffold, skills, lit, guide, data, design, docs`. End the message with the attribution
    line from the session instructions.
