@@ -76,7 +76,7 @@ Targeted OpenAlex keyword searches (`data/snowball/selected_2026-12-10.txt`). Al
 | ☐ | key (name the file `<key>.pdf`) | why | where | access |
 |---|---|---|---|---|
 | ☐ | `garciarodriguez2010low` | Low-cost matching network for ultrasonic transducers — tuning elements to the STHV748/AD8334 | [doi:10.1016/j.phpro.2010.01.132](https://doi.org/10.1016/j.phpro.2010.01.132) | Elsevier OA (one click) |
-| ☐ | `lewis2008costeffective` | Cheap broadband impedance-spectroscopy circuit for piezo transducers — measure |Z| without a VNA | [doi:10.1088/0957-0233/19/10/105102](https://doi.org/10.1088/0957-0233/19/10/105102) | IOP, OA per OpenAlex |
+| ☐ | `lewis2008costeffective` | Cheap broadband impedance-spectroscopy circuit for piezo transducers — measure impedance without a VNA | [doi:10.1088/0957-0233/19/10/105102](https://doi.org/10.1088/0957-0233/19/10/105102) | IOP, OA per OpenAlex |
 | ☐ | `harris2022hydrophone` | Review of hydrophone measurement practice — how to characterise the builds | [PMC10079648](https://pmc.ncbi.nlm.nih.gov/articles/PMC10079648/) | PMC (captcha for bots) |
 | ☐ | `sun2025high` | 2D array with 3D-printed interposers — printed-interconnect route for arrays | [PMC12182227](https://pmc.ncbi.nlm.nih.gov/articles/PMC12182227/) | PMC (captcha for bots) |
 | ☐ | `zapf2026commissioning` | KIT 3D USCT III thesis — the Karlsruhe transducer line (follows `zapf2017diceandfill`, `angerer2022single`) | [doi:10.5445/ir/1000195511](https://doi.org/10.5445/ir/1000195511) | KITopen OA (automatic download failed) |
