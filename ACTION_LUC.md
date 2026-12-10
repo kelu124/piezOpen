@@ -67,3 +67,18 @@ P3 = design classics and array references.
 | ☐ | `smiley2019conformal` | 456-element conformal transcranial UST array | [doi:10.1088/2057-1976/aafcfc](https://iopscience.iop.org/article/10.1088/2057-1976/aafcfc/pdf) | IOP |
 | ☐ | `taghaddos2018bnt` | Single-aperture 3.5 MHz lead-free (BNT) transducer | [doi:10.1109/tuffc.2018.2793874](https://doi.org/10.1109/tuffc.2018.2793874) | IEEE (OpenAlex flags OA) |
 | ☐ | `bertoluzzo2025fft` | Low-cost FFT-based electrical characterisation of a piezo transducer | [doi:10.1109/access.2025.3609970](https://doi.org/10.1109/access.2025.3609970) | CC BY (IEEE Access) |
+
+## Round 2 (2026-12-10) — electrical matching, characterisation, arrays
+Targeted OpenAlex keyword searches (`data/snowball/selected_2026-12-10.txt`). Already fetched in this round:
+`kim2026lowcost`, `an2014broadband`, `rathod2019impedance`, `wang2021evolvable`, `zhu2022increasing`,
+`boujenoui2025advances`, `yildiz2024driving`, `chen2021recent`.
+
+| ☐ | key (name the file `<key>.pdf`) | why | where | access |
+|---|---|---|---|---|
+| ☐ | `garciarodriguez2010low` | Low-cost matching network for ultrasonic transducers — tuning elements to the STHV748/AD8334 | [doi:10.1016/j.phpro.2010.01.132](https://doi.org/10.1016/j.phpro.2010.01.132) | Elsevier OA (one click) |
+| ☐ | `lewis2008costeffective` | Cheap broadband impedance-spectroscopy circuit for piezo transducers — measure |Z| without a VNA | [doi:10.1088/0957-0233/19/10/105102](https://doi.org/10.1088/0957-0233/19/10/105102) | IOP, OA per OpenAlex |
+| ☐ | `harris2022hydrophone` | Review of hydrophone measurement practice — how to characterise the builds | [PMC10079648](https://pmc.ncbi.nlm.nih.gov/articles/PMC10079648/) | PMC (captcha for bots) |
+| ☐ | `sun2025high` | 2D array with 3D-printed interposers — printed-interconnect route for arrays | [PMC12182227](https://pmc.ncbi.nlm.nih.gov/articles/PMC12182227/) | PMC (captcha for bots) |
+| ☐ | `zapf2026commissioning` | KIT 3D USCT III thesis — the Karlsruhe transducer line (follows `zapf2017diceandfill`, `angerer2022single`) | [doi:10.5445/ir/1000195511](https://doi.org/10.5445/ir/1000195511) | KITopen OA (automatic download failed) |
+| ☐ | `itsumi2009low` | Low-attenuation silicone-rubber lens material — lens recipe for focused elements | [doi:10.1109/tuffc.2009.1111](https://doi.org/10.1109/tuffc.2009.1111) | IEEE (paywalled) |
+| ☐ | `pramanik2019effective` | Review of 1-3 piezocomposite effective properties — needed if we dice-and-fill | [doi:10.1088/1361-665x/ab350a](https://doi.org/10.1088/1361-665x/ab350a) | IOP, OA per OpenAlex |

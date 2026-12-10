@@ -6,6 +6,7 @@ description: Expand the piezOpen literature base by citation snowballing (refere
 # literature-snowball
 
 1. **Seeds**: DOIs of every source in `literature/REVIEW.md` → `data/snowball/seeds.txt` (add new ones).
+   *Targeted alternative*: `python3 -I scripts/oa_search.py <known_dois.txt> <queries.txt>` — OpenAlex keyword search, skips known DOIs (queries kept in `data/snowball/queries_<date>.txt`).
 2. **Snowball**: `python3 scripts/snowball.py data/snowball/seeds.txt data/snowball/candidates.tsv --min-score 6`
    (anonymous OpenAlex; ~5 min for 20 seeds; huge seeds like review papers may hit a 401 on cursor paging — harmless).
    The keyword score is noisy (it likes high-frequency/composite papers): **hand-pick** in-band (1–10 MHz),
