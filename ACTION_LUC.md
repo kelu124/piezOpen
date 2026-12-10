@@ -18,19 +18,21 @@ P3 = design classics and array references.
 | ☐ | key (name the file `<key>.pdf`) | why | where | access |
 |---|---|---|---|---|
 | ☐ | `roberts2023phd` | M. Roberts PhD thesis (UCL 2023) — the reference open array build; thesis-only detail (prototyping of backing/matching, KLM attempts) | [link](https://discovery.ucl.ac.uk/id/eprint/10180081) | UCL Discovery, CC BY-NC (Cloudflare blocks bots) |
-| ☐ | `roberts2019flexuct` | FlexUCT 2019 — open-UST precursor | [link](https://discovery.ucl.ac.uk/10135090/) | UCL Discovery (Cloudflare) |
+| ☑ | `roberts2019flexuct` | FlexUCT 2019 — open-UST precursor | [link](https://discovery.ucl.ac.uk/10135090/) | UCL Discovery (Cloudflare) |
 | ☐ | `roberts2022matching` | open-UST matching-layer deposition method & inter-element variation (IUS 2022) | [doi:10.1109/ius54386.2022.9957739](https://doi.org/10.1109/ius54386.2022.9957739) | IEEE; maybe on UCL Discovery |
-| ☐ | `hu2022affordable` | $80 3D-printed focused transducer 1.5/3/6 MHz, design on GitHub — closest to a DIY focused build | [doi:10.1109/tbme.2022.3150781](https://pmc.ncbi.nlm.nih.gov/articles/PMC9443669/) | PMC author manuscript (captcha for bots) |
+| ☑ | `hu2022affordable` | $80 3D-printed focused transducer 1.5/3/6 MHz, design on GitHub — closest to a DIY focused build | [doi:10.1109/tbme.2022.3150781](https://pmc.ncbi.nlm.nih.gov/articles/PMC9443669/) | PMC author manuscript (captcha for bots) |
 | ☐ | `hu2023protocol` | STAR Protocols step-by-step for the device above (+ find the GitHub link inside) | [doi:10.1016/j.xpro.2023.102132](https://doi.org/10.1016/j.xpro.2023.102132) | CC BY-NC-ND (Cell Press OA) |
 | ☐ | `kim2014rapid` | Rapid prototyping fabrication of focused ultrasound transducers — top snowball hit | [doi:10.1109/tuffc.2014.3070](https://doi.org/10.1109/tuffc.2014.3070) | IEEE (paywalled) |
 | ☐ | `woodacre2018lowcost` | Low-cost miniature histotripsy transducer — low-cost focused build | [doi:10.1109/tuffc.2018.2869689](https://doi.org/10.1109/tuffc.2018.2869689) | IEEE (paywalled) |
-| ☐ | `eames2008sonicwindow` | 60×60 PZT-on-PCB 5 MHz 2D array, < $200 target — array-on-PCB recipe | [doi:10.1016/j.ultras.2008.01.011](https://pmc.ncbi.nlm.nih.gov/articles/PMC2564607/) | PMC (captcha for bots) |
-| ☐ | `mitra2024pcb` | Low-cost scalable PCB-based 2D arrays (PVDF-TrFE on PCB, 9.8 MHz) | [doi:10.1109/jsen.2023.3344824](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947080/) | PMC (captcha) |
+| ☑ | `eames2008sonicwindow` | 60×60 PZT-on-PCB 5 MHz 2D array, < $200 target — array-on-PCB recipe | [doi:10.1016/j.ultras.2008.01.011](https://pmc.ncbi.nlm.nih.gov/articles/PMC2564607/) | PMC (captcha for bots) |
+| ☑ | `mitra2024pcb` | Low-cost scalable PCB-based 2D arrays (PVDF-TrFE on PCB, 9.8 MHz) | [doi:10.1109/jsen.2023.3344824](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947080/) | PMC (captcha) |
 | ☐ | `mitra2024volumetric` | Low-cost, easily fabricated planar array transducers (SPIE 2024) | [doi:10.1117/12.3001634](https://doi.org/10.1117/12.3001634) | SPIE (paywalled) |
 | ☐ | `wilson2024local` | Locally constructed multi-element imaging transducer for resource-poor settings | [doi:10.1016/j.ipemt.2024.100023](https://doi.org/10.1016/j.ipemt.2024.100023) | CC BY-NC-ND (Elsevier OA) |
 | ☑ | `poorman2016opensource` | Open-source small-animal MR-guided FUS system (hardware files) | [doi:10.1186/s40349-016-0066-7](https://jtultrasound.biomedcentral.com/track/pdf/10.1186/s40349-016-0066-7) | OA (BMC) — one click |
 | ☐ | `yddal2014opensource` | Open-source high-throughput ultrasound treatment chamber | [doi:10.1515/bmt-2014-0046](https://hal.science/hal-03192888) | OA (HAL) — one click |
 | ☐ | `smets2026opensource-supp` | Supplementary methods (build instructions) of the already-fetched Smets 2026 letter | [doi:10.1016/j.brs.2026.103087](https://doi.org/10.1016/j.brs.2026.103087) | CC BY — supplement tab |
+
+| ☐ | `javid2024modular` | The 16-element PZT-on-PCB array procedure that Casavant 2026 (the reference thesis) follows step by step | search the title "A modular 16-channel high-voltage ultrasound phased array system for therapeutic medical applications" (Neuroelectronics, 2024) | unknown |
 
 ## P2 — material recipes (matching, backing, lenses)
 | ☐ | key (name the file `<key>.pdf`) | why | where | access |

@@ -15,3 +15,4 @@
 - 2026-12-10 — Literature round 2: targeted OpenAlex keyword search (scripts/oa_search.py, 19 queries), 15 papers selected, 8 PDFs fetched, 7 added to ACTION_LUC.md (data/snowball/*_2026-12-10.*, data/articles/INDEX.md, ACTION_LUC.md)
 - 2026-12-10 — Literature round 3: 10 more OpenAlex queries, 12 papers selected, 7 PDFs fetched, 5 added to ACTION_LUC.md (data/snowball/*_2026-12-10b.*, INDEX.md, ACTION_LUC.md)
 - 2026-12-10 — Triaged incoming/ (2 PDFs from the owner): le2025fabrication, poorman2016opensource → data/articles/, INDEX + ACTION_LUC ticked
+- 2026-12-10 — Triaged incoming/ (6 files): casavant2026accessible (the owner's reference thesis), roberts2019flexuct, hu2022affordable, mitra2024pcb, eames2008sonicwindow; duplicate of le2025fabrication deleted; javid2024modular added to ACTION_LUC

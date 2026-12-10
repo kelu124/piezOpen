@@ -1,6 +1,9 @@
 # TODO
 
 ## Literature
+- [ ] **TOP: paper-to-guide casavant2026accessible** — the reference thesis the owner named ("Development of an Accessible Ultrasound Tomography System", Penn State MSc 2026, NOT Roberts' open-UST as assumed on 2026-12-09). 16-element 1.3 MHz APC850 array, PZT slab on PCB with silver paste + Loctite Marine epoxy, diced on PCB, 36 AWG wires soldered at 300 °C, Sylgard 184 seal; $22/array + $38 consumables; ADA4805 LNA + PIC32MZ ADC. Note: kerf given as 0.015 mm (Table 2.1) vs 150 µm (text) — flag. Then fold into REVIEW.md and ARRAY.md.
+- [ ] Resolve DOI of javid2024modular (Neuroelectronics 2024) when network is back; try OA fetch
+- [ ] paper-to-guide for owner-dropped: hu2022affordable (P1, $80 focused 3D-printed), mitra2024pcb (PCB 2-D array), eames2008sonicwindow, roberts2019flexuct (merge into openust note)
 - [ ] Owner: work through ACTION_LUC.md (42 papers P1–P3 + 7 in round 2 + 5 in round 3, P1 first)
 - [ ] paper-to-guide le2025fabrication (owner-dropped): 80-element piezo array bonded to a flex PCB, peel strength up to 2.7 N/mm, contact ~0.11 Ω, 100% yield; air- vs epoxy-filled kerfs → array guide / ARRAY.md (flex-PCB route)
 - [ ] Literature note poorman2016opensource (owner-dropped): open-source MRgFUS system; mostly system/software, check transducer + drive/matching details
