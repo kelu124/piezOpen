@@ -25,3 +25,5 @@ description: Find an open-access copy of an academic paper or thesis about piezo
    or the Read tool with `pages:` for figures/tables.
 
 PDFs are git-ignored; INDEX.md is the source of truth for re-fetching.
+
+After fetching: write the one-pager with the `paper-onepager` skill (`onepagers/<key>.md`) and run `python3 scripts/build_materials.py`.

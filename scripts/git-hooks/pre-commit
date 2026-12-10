@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Refuse to commit original PDFs / large binaries (papers must never reach the remote).
+bad=$(git diff --cached --name-only --diff-filter=AM | grep -iE '\.(pdf|zip|7z|tar\.gz|stl|step|stp|f3d|fcstd|mp4|mov)$')
+big=$(git diff --cached --name-only --diff-filter=AM | while read -r f; do [ -f "$f" ] && [ "$(stat -c%s "$f")" -gt 1048576 ] && echo "$f"; done)
+if [ -n "$bad$big" ]; then
+  echo "pre-commit: refusing to commit binaries / files > 1 MB:" >&2
+  printf '  %s\n' $bad $big >&2
+  echo "Keep them git-ignored and record the source URL in the relevant INDEX.md." >&2
+  exit 1
+fi

@@ -1,6 +1,12 @@
 # TODO
 
+## Owner (Luc)
+- [ ] **Reach out to Taylor S. Casavant** (Penn State, Almekkawy Ultrasound Lab; thesis `casavant2026accessible`) — his future-work plan (§4.1.1: FPGA burst generation + HV amplifier + multi-channel ADCs synced to TX, all 16 RX elements at once; §4.1.2: 256 × 8-element helmet) is what the quad_fpga stack already does (STHV748 HV pulser, AD8334 TGC, AD9633 4-ch ADC, FPGA). Offer the boards/gateware to replace his SDG1032X + ADA4805 + PIC32 chain and fix his TX→RX pickup (§3.1.3). Talking points in `onepagers/casavant2026accessible.md` ("Fit with our stack"). Also ask him for the javid2024modular PDF and for C0/impedance of his elements.
+
 ## Literature
+- [ ] Fix literature/stevenson2025fresnel.md: which material gave 3.8 W is ambiguous — Table 5 says PZ12 3.80 W, PZ37 3.40 W (one-pager is correct)
+- [ ] Owner: copy materials ideas into a shopping list once guides settle — see materials.md (413 rows; best-sourced: StrongX resin, Araldite 2020 + 25 µm Goodfellow W, Sylgard 184, MG 8331 silver epoxy, Epo-tek 301)
+- [ ] Unreadable figure tables: joyce2014crossed Tables 3.1/3.2/4.3 are images — read visually if needed
 - [ ] **TOP: paper-to-guide casavant2026accessible** — the reference thesis the owner named ("Development of an Accessible Ultrasound Tomography System", Penn State MSc 2026, NOT Roberts' open-UST as assumed on 2026-12-09). 16-element 1.3 MHz APC850 array, PZT slab on PCB with silver paste + Loctite Marine epoxy, diced on PCB, 36 AWG wires soldered at 300 °C, Sylgard 184 seal; $22/array + $38 consumables; ADA4805 LNA + PIC32MZ ADC. Note: kerf given as 0.015 mm (Table 2.1) vs 150 µm (text) — flag. Then fold into REVIEW.md and ARRAY.md.
 - [ ] Resolve DOI of javid2024modular (Neuroelectronics 2024) when network is back; try OA fetch
 - [ ] paper-to-guide for owner-dropped: hu2022affordable (P1, $80 focused 3D-printed), mitra2024pcb (PCB 2-D array), eames2008sonicwindow, roberts2019flexuct (merge into openust note)

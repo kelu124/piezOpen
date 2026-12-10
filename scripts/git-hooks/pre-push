@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Last line of defence: refuse to push any commit that adds a PDF/binary.
+while read -r lref lsha rref rsha; do
+  [ "$lsha" = "0000000000000000000000000000000000000000" ] && continue
+  range=$([ "$rsha" = "0000000000000000000000000000000000000000" ] && echo "$lsha" || echo "$rsha..$lsha")
+  bad=$(git log --name-only --diff-filter=AM --format= $range | grep -iE '\.(pdf|zip|7z|stl|step|stp|f3d|mp4|mov)$' | sort -u)
+  if [ -n "$bad" ]; then echo "pre-push: refusing, these binaries are in the pushed commits:" >&2; echo "$bad" >&2; exit 1; fi
+done
+exit 0
