@@ -12,13 +12,13 @@ Every claim here cites a paper key plus a section, figure or table. Our own reas
 
 | | |
 |---|---|
-| Articles in hand | **56 PDFs** (local only, never committed) — catalogue in [`data/articles/INDEX.md`](data/articles/INDEX.md) |
-| One-pagers | **56 / 56**: one page of transducer-making intel per article in [`onepagers/`](onepagers/) |
+| Articles in hand | **63 PDFs** (local only, never committed) — catalogue in [`data/articles/INDEX.md`](data/articles/INDEX.md) |
+| One-pagers | **63 / 63**: one page of transducer-making intel per article in [`onepagers/`](onepagers/) |
 | Article tags | [`TAGS.md`](TAGS.md): every article tagged by kind, layout, focus, piezo, band, actions, materials, equipment, **complexity 1–5**, fit with our stack, with a **Doable builds** shortlist |
-| Materials tracker | [`materials.md`](materials.md): **444 rows** (piezo, epoxies, conductive pastes, silicones, backing, matching, lenses, fillers, 3D-print resins, cables), each linked to its source |
+| Materials tracker | [`materials.md`](materials.md): **502 rows** (piezo, epoxies, conductive pastes, silicones, backing, matching, lenses, fillers, 3D-print resins, cables), each linked to its source |
 | Literature notes + build guides | 6 detailed notes in [`literature/`](literature/), 6 guides + the synthesis [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) |
 | Literature review | [`literature/REVIEW.md`](literature/REVIEW.md) |
-| Papers to download by hand | **43 open / 55** in [`ACTION_LUC.md`](ACTION_LUC.md) |
+| Papers to download by hand | **46 open / 58** in [`ACTION_LUC.md`](ACTION_LUC.md) |
 | DIY projects & tools | 28 entries in [`data/projects/INDEX.md`](data/projects/INDEX.md); no hobbyist MHz transducer builds exist on GitHub, only design and simulation tools |
 
 ## Where to start
@@ -47,7 +47,7 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
   - Offer the boards and gateware. They would also fix his transmit-to-receive pickup of about 4 Vpp (§3.1.3).
   - Ask him for the Javid 2024 procedure paper and for C0 and impedance data on his elements.
   - Talking points are in [the one-pager](onepagers/casavant2026accessible.md), under "Fit with our stack".
-- [ ] **Get the next papers.** See [What to get next](#what-to-get-next) below. 43 are still open in [`ACTION_LUC.md`](ACTION_LUC.md).
+- [ ] **Get the next papers.** See [What to get next](#what-to-get-next) below. 46 are still open in [`ACTION_LUC.md`](ACTION_LUC.md).
 - [ ] **Build and measure** variant B of [`guides/SINGLE_ELEMENT.md`](guides/SINGLE_ELEMENT.md) (3.5 MHz, Ø10–12.7 mm). Feed back an impedance sweep and a pulse-echo trace. For a quicker focused first build, Hu's step-by-step protocol ([`hu2023protocol`](onepagers/hu2023protocol.md)) takes 0.5–1 h with a bought PZT bowl. Its CAD is on [GitHub](https://github.com/ChenUltrasoundLabWUSTL/stereotactic-system).
 - [ ] **Shopping list** from [`materials.md`](materials.md) once the guides settle. Best-sourced so far:
   - Liqcreate StrongX resin
@@ -62,6 +62,7 @@ Taken from the *Owner* section of [`.claude/TODO.md`](.claude/TODO.md):
 
 Save each as `<key>.pdf`, or any name, and drop it in `incoming/`. Check that you saved the **PDF**: Elsevier sometimes saves a "security verification" HTML page instead.
 Last drop (2026-12-10): `kang2022interposer`, `hu2023protocol`, `barakat2023matching`, `barakat2023backing` were filed. Five other files were copies of papers already here.
+Round 4 search (2026-12-11): 7 new PDFs fetched automatically (`zhang2025endoscope`, `speicher2025wearable`, `li2024radial`, `jiang2019microscale`, `mostovykh2016pvdf`, `kim2018ring`, `maclennan2010micromoulded`); 3 more need you (below).
 
 **1. Highest value: these feed the next build guides**
 
@@ -72,6 +73,7 @@ Last drop (2026-12-10): `kang2022interposer`, `hu2023protocol`, `barakat2023matc
 | `smets2026opensource-supp` | the **supplementary file** of Smets 2026. The main letter is already here; the build details are in the supplement | [article page](https://doi.org/10.1016/j.brs.2026.103087), Supplementary data |
 | `kim2014rapid` | rapid prototyping of focused transducers | [IEEE](https://doi.org/10.1109/tuffc.2014.3070) |
 | `woodacre2018lowcost` | low-cost array build | [IEEE](https://doi.org/10.1109/tuffc.2018.2869689) |
+| `lemaire2024rochelle` | **new:** lead-free Rochelle salt you can grow yourself as the piezo of an ultrasonic transducer — the most DIY piezo route found so far | [HAL](https://hal.science/hal-05125969) (free; blocks bots) |
 | `roberts2022matching` | how open-UST deposits its matching layer, and how much elements vary | [IEEE](https://doi.org/10.1109/ius54386.2022.9957739) (maybe also on UCL Discovery) |
 
 **2. Free, about one click each** (blocked for bots only)
@@ -95,6 +97,8 @@ Last drop (2026-12-10): `kang2022interposer`, `hu2023protocol`, `barakat2023matc
   - `wei2022sparse` [Erasmus](https://pure.eur.nl/en/publications/120daa07-8ae5-4e90-9189-f0e8812383ec)
   - `chen2022laser` [IEEE OJ-UFFC](https://doi.org/10.1109/ojuffc.2022.3188746)
   - `zapf2026commissioning` [KITopen](https://doi.org/10.5445/ir/1000195511)
+  - `qian2011array` [Southampton](https://eprints.soton.ac.uk/336225/1/Thesis_final.pdf) (low priority, mostly high frequency)
+  - `tudelft_fee801ae` [TU Delft](https://repository.tudelft.nl/file/File_fee801ae-f05f-40c7-8f4e-fc666f96b63f) (campus-only; only if you have access)
 
 **3. Paywalled: needs a library login or an email to the authors**
 

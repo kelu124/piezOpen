@@ -1,0 +1,15 @@
+key	status	source
+zhang2025endoscope	ok	arxiv
+li2024radial	ok	mdpi
+jiang2019microscale	ok	mdpi
+speicher2025wearable	ok	mdpi
+mostovykh2016pvdf	ok	ec-nantes
+kim2018ring	ok	orbit.dtu.dk postprint
+maclennan2010micromoulded	ok	stax.strath.ac.uk
+lemaire2024rochelle	blocked	hal.science bot check (HTML)
+qian2011array	blocked	eprints.soton bot check (HTML)
+tudelft_fee801ae	refused	campus-only / embargo
+(dropped) wong2017pmnpt	out-of-band	PolyU MPhil, 20 MHz PMN-PT
+(dropped) manh2013silicon	out-of-band	NTNU PhD, 15 MHz MEMS matching
+(dropped) zhang2024smpmnpt	out-of-band	12.4 MHz Sm-PMN-PT
+(dropped) sun2020composite	out-of-band	400 kHz 1-3 composite

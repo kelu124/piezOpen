@@ -15,4 +15,4 @@ for q in queries:
         seen.add(doi)
         oa=w["open_access"]; src=((w.get("primary_location") or {}).get("source") or {}).get("display_name","")
         print(f'{w["publication_year"]}\t{w["cited_by_count"]}\t{"OA" if oa["is_oa"] else "--"}\t{doi}\t{(w["title"] or "")[:110]}\t{src[:40]}')
-    time.sleep(1)
+    time.sleep(4)

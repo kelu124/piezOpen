@@ -2,7 +2,7 @@
 
 ## Owner (Luc)
 - [ ] **Reach out to Taylor S. Casavant** (Penn State, Almekkawy Ultrasound Lab; thesis `casavant2026accessible`) — his future-work plan (§4.1.1: FPGA burst generation + HV amplifier + multi-channel ADCs synced to TX, all 16 RX elements at once; §4.1.2: 256 × 8-element helmet) is what the quad_fpga stack already does (STHV748 HV pulser, AD8334 TGC, AD9633 4-ch ADC, FPGA). Offer the boards/gateware to replace his SDG1032X + ADA4805 + PIC32 chain and fix his TX→RX pickup (§3.1.3). Talking points in `onepagers/casavant2026accessible.md` ("Fit with our stack"). Also ask him for the javid2024modular PDF and for C0/impedance of his elements.
-- [ ] **Download the 43 remaining papers in `ACTION_LUC.md`** — prioritised shortlist in README → *What to get next*: (1) roberts2023phd, javid2024modular, smets2026opensource **supplement**, kim2014rapid, woodacre2018lowcost, roberts2022matching; (2) the free/one-click ones; (3) paywalled material recipes via a library.
+- [ ] **Download the 46 remaining papers in `ACTION_LUC.md`** — prioritised shortlist in README → *What to get next*: (1) roberts2023phd, javid2024modular, smets2026opensource **supplement**, kim2014rapid, woodacre2018lowcost, roberts2022matching, lemaire2024rochelle (Rochelle salt, DIY piezo); (2) the free/one-click ones; (3) paywalled material recipes via a library.
 - [ ] **Build & measure** `guides/SINGLE_ELEMENT.md` variant B (3.5 MHz, Ø10–12.7 mm, W-epoxy backing) and feed results (impedance sweep, pulse-echo) back.
 - [ ] **Shopping list** from `materials.md` once guides settle — best-sourced so far: Liqcreate StrongX resin, Araldite 2020 + 25 µm Goodfellow W, Sylgard 184, MG Chemicals 8331 silver epoxy, Epo-Tek 301, APC 850 plates.
 - [ ] On any other clone: `git config core.hooksPath scripts/git-hooks` (PDF/binary push guard).
@@ -33,3 +33,4 @@
 - [ ] guides/<key>.md — one build guide per relevant paper
 - [ ] guides/ARRAY.md — synthesis guide (after joyce2014crossed / woerdman2023 guides)
 - [ ] Electrical interface notes for the pulser/AFE (impedance, tuning, cabling)
+- [ ] Tags vocabulary requests (round 4): piezo `2-2-composite`, `cmut`; focus `natural-focus`; actions `micromould`, `press-focus`, `pot-epoxy`, `silver-sputter`; equipment `photolithography`, `charge-amplifier`; materials `aluminium-tape`, `kerf-filler`. Decide, add to tags_vocab.json, retag zhang2025endoscope / kim2018ring / maclennan2010micromoulded.

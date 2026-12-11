@@ -97,3 +97,11 @@ Selected in `data/snowball/selected_2026-12-10b.txt`. Already fetched in this ro
 | ☐ | `islam2014understanding` | Effect of the adhesive layer on a bonded piezo's impedance — bond-line control | [doi:10.1088/0964-1726/23/12/125037](https://doi.org/10.1088/0964-1726/23/12/125037) | IOP, OA per OpenAlex |
 | ☐ | `chen2022laser` | Laser-micromachined flexible line array — a dicing alternative | [doi:10.1109/ojuffc.2022.3188746](https://doi.org/10.1109/ojuffc.2022.3188746) | IEEE OJ-UFFC (OA) |
 | ☑ | `le2025fabrication` | Piezo array fabrication steps (dicing, interconnect) | [doi:10.1007/s00542-025-05892-3](https://doi.org/10.1007/s00542-025-05892-3) | Springer (OA) |
+
+## Round 4 (2026-12-11) — build resources
+
+| ☐ | key (name the file `<key>.pdf`) | why | where | access |
+|---|---|---|---|---|
+| ☐ | `lemaire2024rochelle` | Rochelle salt grown in the lab as a lead-free, kitchen-chemistry piezo for ultrasonic transducers — a true DIY piezo route | [HAL](https://hal.science/hal-05125969) · [doi:10.1109/ojuffc.2024.3475348](https://doi.org/10.1109/ojuffc.2024.3475348) | OA; HAL and IEEE refuse bots, one click in a browser |
+| ☐ | `qian2011array` | Southampton PhD on array transducers (piezo layer, single-element chapter) — mostly high frequency, low priority | [eprints.soton.ac.uk/336225](https://eprints.soton.ac.uk/336225/1/Thesis_final.pdf) | free; bot check |
+| ☐ | `tudelft_fee801ae` | TU Delft MSc: small low-cost PZT phased array, dicing optimisation, flip-chip flow — only if you have TU Delft access or can ask the author | [repository.tudelft.nl](https://repository.tudelft.nl/file/File_fee801ae-f05f-40c7-8f4e-fc666f96b63f) | campus-only / embargoed |
