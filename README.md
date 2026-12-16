@@ -1,3 +1,5 @@
+[![Docs license: CC BY-SA 3.0](https://img.shields.io/badge/docs-CC--BY--SA--3.0-lightgrey.svg)](LICENSE)
+[![Software license: GPL v3+](https://img.shields.io/badge/software-GPL--3.0--or--later-blue.svg)](scripts/LICENSE)
 ![GitHub last commit](https://img.shields.io/github/last-commit/kelu124/piezOpen)
 [![Documentation](https://img.shields.io/badge/documentation-build%20guides-green.svg)](guides/)
 [![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green.svg)](https://un0rick.cc)
@@ -162,3 +164,10 @@ scripts/             helper scripts + git hooks
 incoming/            drop folder (git-ignored)
 .claude/             skills, TODO/DONE, commit notes, settings (SessionStart hook)
 ```
+
+## License
+
+- **Documentation and data** (everything outside `scripts/`): [CC BY-SA 3.0](LICENSE).
+- **Software** (`scripts/`): [GPL-3.0-or-later](scripts/LICENSE).
+
+The papers, theses and projects cited here stay under their own authors' or publishers' terms, as do any quoted passages. The PDFs are not distributed in this repo.

@@ -23,3 +23,4 @@
 - 2026-12-11 — Round 4 literature search: 10 resources (OpenAlex + web). 7 fetched (zhang2025endoscope, speicher2025wearable, li2024radial, jiang2019microscale, mostovykh2016pvdf, kim2018ring [CMUT, 183 kHz], maclennan2010micromoulded) with one-pagers + tags (3 agents); 3 to ACTION_LUC Round 4 (lemaire2024rochelle, qian2011array, tudelft_fee801ae); 4 out-of-band finds dropped. 63 articles, materials.md 502 rows; oa_search.py sleep 1→4 s (429s).
 - 2026-12-16 — Round 5 quick search (web): clinard2022tank (hydrophone scanning tank) and mariello2019coatings (waterproof coatings) registered in INDEX + ACTION_LUC, not fetched; README/TODO counts 48 open / 60.
 - 2026-12-16 — README badges mirrored from kelu124/pic0rick (shared links + last commit; licence/OSHWA/firmware badges left out, not applicable).
+- 2026-12-16 — Licences added: CC BY-SA 3.0 (LICENSE, docs + data), GPL-3.0-or-later (scripts/LICENSE); README badges + License section.
