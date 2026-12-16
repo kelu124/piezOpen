@@ -105,3 +105,10 @@ Selected in `data/snowball/selected_2026-12-10b.txt`. Already fetched in this ro
 | ☐ | `lemaire2024rochelle` | Rochelle salt grown in the lab as a lead-free, kitchen-chemistry piezo for ultrasonic transducers — a true DIY piezo route | [HAL](https://hal.science/hal-05125969) · [doi:10.1109/ojuffc.2024.3475348](https://doi.org/10.1109/ojuffc.2024.3475348) | OA; HAL and IEEE refuse bots, one click in a browser |
 | ☐ | `qian2011array` | Southampton PhD on array transducers (piezo layer, single-element chapter) — mostly high frequency, low priority | [eprints.soton.ac.uk/336225](https://eprints.soton.ac.uk/336225/1/Thesis_final.pdf) | free; bot check |
 | ☐ | `tudelft_fee801ae` | TU Delft MSc: small low-cost PZT phased array, dicing optimisation, flip-chip flow — only if you have TU Delft access or can ask the author | [repository.tudelft.nl](https://repository.tudelft.nl/file/File_fee801ae-f05f-40c7-8f4e-fc666f96b63f) | campus-only / embargoed |
+
+## Round 5 (2026-12-16) — characterisation, waterproofing
+
+| ☐ | key (name the file `<key>.pdf`) | why | where | access |
+|---|---|---|---|---|
+| ☐ | `clinard2022tank` | **High.** Low-cost 3-D hydrophone scanning tank with MATLAB GUI — to map the beams of the builds | [doi:10.1016/j.ultrasmedbio.2021.09.022](https://doi.org/10.1016/j.ultrasmedbio.2021.09.022) · build files reportedly at [OSF ys7jr](https://osf.io/ys7jr/) (not checked) | Elsevier (paywalled) |
+| ☐ | `mariello2019coatings` | Medium. Parylene-C / PDMS / PMMA / PVDF coatings compared in water; parylene-C best against corrosion but micro-cracks under cycling. Flexible microdevices, not bulk PZT | [doi:10.3390/mi10110739](https://doi.org/10.3390/mi10110739) | MDPI (open access) |
